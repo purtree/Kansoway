@@ -23,8 +23,8 @@ const pageUrl=(l,key=null)=>`${origin}/${l==='cs'&&key===null?'':page(l,key)}`;
 const alternateUrls=key=>[...langs.map(l=>[l,pageUrl(l,key)]),['x-default',pageUrl('cs',key)]];
 const link=(l,d,key=null)=>base(l)+page(d,key);
 const image=(l,file,alt,attrs='')=>`<img src="${base(l)}assets/${file}" alt="${esc(alt)}" ${attrs}>`;
-const mailIntro={cs:'Ahoj,\nzajímá mě tento výběr Kanso Way:\n\n',en:'Hello,\nI would like to know more about this Kanso Way selection:\n\n',de:'Hallo,\nich möchte mehr über diese Auswahl von Kanso Way erfahren:\n\n'};
-const mailEnd={cs:'\n\nProsím o bližší informace, až bude výběr připravený.\n\nDěkuji.',en:'\n\nPlease share more information when the selection is ready.\n\nThank you.',de:'\n\nBitte senden Sie mir weitere Informationen, sobald die Auswahl bereit ist.\n\nVielen Dank.'};
+const mailIntro={cs:'Dobrý den,\nzajímá mě:\n\n',en:'Hello,\nI would like to know more about this Kanso Way selection:\n\n',de:'Hallo,\nich möchte mehr über diese Auswahl von Kanso Way erfahren:\n\n'};
+const mailEnd={cs:'\n\nProsím, dejte mi vědět, až budete mít více informací.\n\nDěkuji.',en:'\n\nPlease share more information when the selection is ready.\n\nThank you.',de:'\n\nBitte senden Sie mir weitere Informationen, sobald die Auswahl bereit ist.\n\nVielen Dank.'};
 const mail=(l,label)=>`mailto:petr@stillma.com?subject=${encodeURIComponent('Kanso Way — '+label)}&body=${encodeURIComponent(mailIntro[l]+label+mailEnd[l])}`;
 
 function header(l,key){

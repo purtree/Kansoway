@@ -2,44 +2,44 @@ export const journal = {
   cs: [
     {
       slug: 'rucnik',
-      kind: 'Výběr materiálu',
+      kind: 'Výběr ručníků',
       title: 'Co od ručníku čekáme',
-      summary: 'Savost, schnutí na háčku a omak po praní. Podle čeho chceme vybírat první kolekci.',
+      summary: 'Zajímá nás, jak saje, jak dlouho schne a co s ním udělá praní. Podle toho chceme vybírat první kolekci.',
       image: 'daily-study.webp',
-      alt: 'Materiálová studie koupelnového textilu v přirozeném světle.',
+      alt: 'Ilustrační obrázek ručníku na světlé dřevěné desce.',
       paragraphs: [
-        ['Při prvním použití', 'Ručník bereme do ruky několikrát denně. Při výběru nás proto zajímá, jak přebírá vodu z pokožky, jak se s ním manipuluje a zda jeho rozměr odpovídá použití. Pro ruce u umyvadla a pro osušení po sprše hledáme rozdílné velikosti. Samotná měkkost při prvním doteku o celém výrobku vypovídá jen částečně.'],
-        ['Mezi dvěma sprchami', 'Stejně podstatná je doba, kterou ručník stráví zavěšený. V běžné koupelně často visí na jednom háčku, někdy blízko stěny. Při porovnávání vzorků chceme sledovat schnutí právě v takových podmínkách. Výsledky mají smysl při stejné teplotě, vlhkosti a způsobu věšení. Velká savost a příjemná hmotnost musejí fungovat společně s každodenní údržbou.'],
-        ['Po opakovaném praní', 'Vzorek chceme posuzovat také po několika pracích cyklech podle pokynů výrobce. Zajímá nás změna rozměrů, tvar okrajů, stav švů i pocit látky na pokožce. Důležité je znát skutečné složení a nároky na péči předem. Člověk by měl snadno poznat, zda mu výrobek zapadne do způsobu, jakým doma pere a suší prádlo.'],
-        ['Před zařazením do kolekce', 'První výběr připravujeme kolem několika velikostí a barev, ze kterých půjde sestavit sadu. Imabari je jeden z uvažovaných směrů. Konkrétní původ a vlastnosti budeme posuzovat u jednotlivých vzorků. Tento text popisuje naše kritéria výběru; výsledky zkoušek zatím nemáme. Ke každému vybranému výrobku chceme přiřadit srozumitelnou specifikaci a pokyny k péči.']
+        ['U umyvadla a po sprše', 'Ručník má dobře sát a být příjemný na kůži. U prvních vzorků chceme vyzkoušet obojí. Zajímá nás také, jestli nám vyhovuje jejich velikost a váha. Pro koupelnu připravujeme tři velikosti: malý ručník, ručník na ruce a osušku. Ze stejných kusů pak půjde sestavit sadu.'],
+        ['Uschne do dalšího použití?', 'Vzorky chceme pověsit na háček a sledovat, kdy budou zase suché. Právě tak totiž ručník často schne doma, shrnutý do několika vrstev a blízko stěny. Abychom je mohli porovnat, budeme je zkoušet při stejné teplotě a vlhkosti a věšet stejným způsobem.'],
+        ['Co s ním udělá praní', 'Po několika praních se chceme podívat, jestli se nezkroutil lem, nepovolily švy nebo se nezměnila velikost. Znovu vyzkoušíme i to, jak ručník saje a jaký je na kůži. Prát budeme podle pokynů výrobce. Ty pak uvedeme i u vybraných ručníků, abyste předem věděli, jakou péči potřebují.'],
+        ['Jak vybereme první kolekci', 'Ručníky hledáme mimo jiné v japonském Imabari. O zařazení do kolekce rozhodne konkrétní výrobek a to, jak si povede při zkoušení. Vzorky a testy teprve připravujeme, výsledky proto zatím nemáme. Až vybereme první kusy, uvedeme u nich původ, složení, rozměry a návod na praní.']
       ]
     },
     {
       slug: 'bez-aplikace',
-      kind: 'Úvaha o designu',
-      title: 'Když věc nepotřebuje další aplikaci',
-      summary: 'Co má jít ovládat přímo a jak přemýšlíme o účtech, připojení a životnosti elektroniky.',
+      kind: 'Ovládání a elektronika',
+      title: 'Když stačí tlačítko',
+      summary: 'Rozsvítit si u stolu by mělo být snadné. U každé funkce proto řešíme, jak ji ovládat a jestli k tomu potřebuje aplikaci.',
       image: 'kanso-link-evening.webp',
-      alt: 'Koncept pracovního prostoru s dřevěnou základnou a tmavými moduly.',
+      alt: 'Vizualizace stolu s dřevěnou poličkou Kanso-Link ve večerním světle.',
       paragraphs: [
-        ['Ovládání v dosahu', 'Při navrhování pracovního prostoru začínáme tím, co člověk během dne skutečně dělá. Rozsvítí si, odloží telefon, posune si věci blíž k ruce. U každé zamýšlené funkce se ptáme, kde má být její ovládání. Tlačítko nebo otočný prvek může být vhodnou volbou, pokud je jeho účel zřejmý a lze ho snadno najít.'],
-        ['Co přidává připojení', 'Aplikace má smysl tam, kde přináší užitečnou možnost nastavení nebo jinou konkrétní funkci. Současně přidává požadavky: kompatibilní telefon, aktualizace a někdy uživatelský účet. Do návrhu patří i otázka, co se stane při výměně telefonu nebo výpadku připojení. Každou takovou závislost chceme posoudit ještě před tím, než se stane součástí výrobku.'],
-        ['Běžné použití za několik let', 'U elektroniky nás zajímá také delší časový horizont. Jak se člověk dostane k základním funkcím, pokud se změní software? Lze nastavení obnovit přímo na zařízení? Která část potřebuje servis a která může dál sloužit? Odpovědi ovlivňují ovládání, konstrukci i podobu návodu. Srozumitelné používání je proto součástí produktového návrhu od začátku.'],
-        ['Otázky pro Kanso-Link', 'Kanso-Link je zatím koncept modulárního systému pro pracovní stůl. Přemýšlíme o tom, které funkce potřebují elektroniku a jak snadno je půjde obsloužit. Samostatné fungování základních prvků je jeden z návrhových cílů. Konkrétní ovládání, napájení ani závislost na softwaru ještě nejsou uzavřené. Jejich podobu musí určit skutečné použití a ověření prototypu.']
+        ['Rozsvítit a pokračovat v práci', 'Když si chcete večer rozsvítit u stolu, potřebujete snadno najít vypínač. Pro podobné úkony nám vyhovuje tlačítko nebo otočný ovladač přímo na zařízení. I při návrhu Kanso-Linku se nejdřív ptáme, co má člověk udělat a jak mu to usnadnit.'],
+        ['K čemu by byla aplikace', 'Aplikace může pomoci třeba s podrobnějším nastavením. U každé takové funkce si chceme ujasnit, jestli bude vyžadovat účet, internet nebo konkrétní telefon. A také co zůstane použitelné, když se člověk nepřihlásí, vymění telefon nebo mu vypadne připojení. O tom potřebujeme rozhodnout už při navrhování výrobku.'],
+        ['Co bude za několik let', 'Při návrhu potřebujeme počítat i s tím, co se stane, když se přestane aktualizovat aplikace nebo se porouchá elektronika. Chceme vědět, zda půjde zařízení dál ovládat, obnovit jeho nastavení nebo vyměnit vadný díl. To ovlivní, jak jednotlivé díly navrhneme a spojíme.'],
+        ['Jak o tom uvažujeme u Kanso-Linku', 'Kanso-Link je zatím návrh. Chceme, aby k běžnému používání stačilo samotné zařízení. O ovládání, napájení a případném využití softwaru rozhodneme při přípravě prototypu. Pak vyzkoušíme, jak se s ním skutečně pracuje.']
       ]
     },
     {
       slug: 'modularita',
       kind: 'Ze studia',
-      title: 'Proč navrhujeme po dílech',
-      summary: 'Pracovní potřeby se mění. Zkoumáme, jak tomu může odpovídat sestava z jednotlivých částí.',
+      title: 'Proč navrhujeme vyměnitelné díly',
+      summary: 'Telefon chcete mít blíž, klávesnici na chvíli uklidit. Kanso-Link navrhujeme tak, abyste si stůl mohli uspořádat podle sebe.',
       image: 'kanso-link-change.webp',
-      alt: 'Studie modulárního systému Kanso-Link ze dřeva a tmavého kovu.',
+      alt: 'Vizualizace vyjmutí černého modulu z dřevěné poličky Kanso-Link.',
       paragraphs: [
-        ['Jeden stůl, různé dny', 'Někdy je na stole notebook a otevřený zápisník. Jindy člověk potřebuje volnou plochu na kreslení nebo místo pro druhý monitor. Liší se také rozměry stolů a to, kterou ruku používáme častěji. Kanso-Link vychází z otázky, zda se dá pracovní sestava přizpůsobovat těmto změnám pomocí několika dobře navržených dílů.'],
-        ['Co má zůstat a co se mění', 'V konceptu rozlišujeme základ a samostatné moduly. Základ má určovat uspořádání prostoru; jednotlivé části mají plnit konkrétní úkol. Chceme prozkoumat, zda lze nepotřebný nebo opotřebený díl vyměnit a ostatní zachovat. To vyžaduje promyšlené spojení, přístup k součástem a do budoucna také dostupnost náhradních dílů. Samotné rozdělení výrobku na kusy nestačí.'],
-        ['Každý spoj potřebuje pozornost', 'Modulární řešení přidává místa, která musejí přesně navazovat. Zajímá nás stabilita při používání, čištění prostoru mezi díly a opakované sestavování. U částí s elektronikou přibývají otázky napájení, tepla a ochrany kontaktů. Tyto vlastnosti potřebují ověření na skutečném prototypu. Vizualizace může ukázat směr, ale nemůže potvrdit, jak se bude sestava chovat.'],
-        ['Kde jsme dnes', 'Kanso-Link je studie vlastního systému, ve které pracujeme s dřevěným základem a hliníkovými prvky. Výměnitelnost, snadná obsluha a přizpůsobení pracovním potřebám jsou návrhové cíle. Přesná podoba modulů, jejich funkce i způsob spojení zůstávají otevřené. Dalším krokem je vymezit použití jednotlivých částí a podle něj připravit a ověřit první funkční řešení.']
+        ['Stůl se během dne mění', 'Telefon chcete mít na jedné straně, zápisník na druhé. Když začnete psát rukou, hodí se místo, kam odložit klávesnici. Proto Kanso-Link navrhujeme jako poličku s výměnnými moduly: aby se dal přizpůsobit tomu, co zrovna u stolu děláte.'],
+        ['Vyměnit jen to, co potřebujete', 'Chceme, aby dřevěná polička mohla zůstat na stole, i když vám časem přestane vyhovovat některý z doplňků. Tácek by šlo nahradit stojánkem na telefon a poškozený díl vyměnit samostatně. Aby to fungovalo i za několik let, musíme vyřešit způsob uchycení a dostupnost náhradních dílů.'],
+        ['Jak budou díly držet pohromadě', 'U prototypu chceme vyzkoušet, zda moduly pevně sedí, jdou snadno vyjmout a vydrží opakované přestavování. Budeme sledovat i to, jak se čistí mezery mezi jednotlivými díly. U nabíjecího modulu k tomu přibude kontrola napájení, zahřívání a elektrických kontaktů. To všechno je potřeba ověřit na skutečné sestavě.'],
+        ['Kde jsme teď', 'V návrhu pracujeme s poličkou z březové překližky s jasanovou dýhou a s černými hliníkovými prvky. Obrázky ukazují, jak by mohly vypadat společně. Přesnou podobu modulů, jejich uchycení a funkce budeme řešit při přípravě prototypu.']
       ]
     }
   ],

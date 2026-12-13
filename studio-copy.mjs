@@ -1,168 +1,168 @@
 export const studioCopy = {
   "cs": {
     "title": "Kanso-Link",
-    "metaTitle": "Kanso-Link — koncept pracovní sestavy | Kanso Way",
+    "metaTitle": "Kanso-Link — návrh poličky pod monitor | Kanso Way",
     "back": "Zpět na Kanso Way",
     "eyebrow": "KANSO WAY / STUDIO",
-    "lead": "Pracovní sestava s výměnnými moduly.",
-    "intro": "Dřevěný základ a tři návrhy výměnných modulů. Místo pro telefon, drobnosti i klávesnici podle toho, jak u stolu pracujete.",
+    "lead": "Polička pod monitor s výměnnými moduly",
+    "intro": "Navrhujeme ji tak, aby se pod ni vešla klávesnice a drobnosti nahoře měly svoje místo. K tomu slouží tři moduly: tácek, stojánek na telefon a modul pro nabíjení.",
     "moduleCta": "Prohlédnout moduly",
-    "useCta": "Ukázky použití",
-    "conceptNote": "Vizualizace návrhu. Konstrukce, uchycení a funkce se ověří na prototypu.",
+    "useCta": "Jak může vypadat váš stůl",
+    "conceptNote": "Zatím jde o návrh. Na prototypu teprve vyzkoušíme, jak budou díly držet pohromadě a fungovat.",
     "home": {
-      "heading": "Jedna sestava. Různé způsoby práce.",
-      "intro": "Polička a výměnné moduly pro telefon, drobnosti a pracovní vybavení. Prohlédněte si jednotlivé části i návrhy celých sestav.",
+      "heading": "Polička pod monitor s výměnnými doplňky",
+      "intro": "Navrhujeme poličku, pod kterou schováte klávesnici. Telefon a drobnosti budou mít místo v modulech, které si můžete přeskládat podle potřeby.",
       "benefits": [
-        "Plocha pro práci",
-        "Drobnosti po ruce",
-        "Výměnné prvky"
+        "Místo na klávesnici",
+        "Tácek a stojánek",
+        "Výměnné moduly"
       ],
       "cta": "Prohlédnout Kanso-Link"
     },
     "scenes": {
-      "eyebrow": "Návrhy použití",
-      "title": "Jak by mohl vypadat váš stůl.",
-      "intro": "Stejný princip ve třech pracovních situacích.",
-      "tabLabel": "Vyberte pracovní situaci",
+      "eyebrow": "Jak ji využít",
+      "title": "Tři způsoby, jak si uspořádat stůl",
+      "intro": "S monitorem, s notebookem nebo jen se zápisníkem. Podívejte se na tři návrhy sestav.",
+      "tabLabel": "Vyberte si sestavu",
       "items": [
         {
           "id": "desk",
-          "title": "Každodenní práce",
-          "body": "Monitor, telefon a drobnosti na svém místě. Pod poličkou počítáme s prostorem pro odložení klávesnice.",
+          "title": "Práce s monitorem",
+          "body": "Monitor stojí na poličce, telefon ve stojánku a drobnosti leží na tácku. Když potřebujete víc místa, klávesnici zasunete pod poličku.",
           "parts": [
             "Monitor",
-            "Tray a Stand",
-            "Prostor pod poličkou"
+            "Tácek a stojánek",
+            "Místo na klávesnici"
           ],
           "image": "kanso-link-workspace.webp",
-          "alt": "Studie pracovní sestavy s monitorem, dřevěnou poličkou a černými moduly.",
-          "mailLabel": "Kanso-Link — každodenní práce"
+          "alt": "Návrh stolu s monitorem na dřevěné poličce, táckem a stojánkem na telefon.",
+          "mailLabel": "Kanso-Link — sestava s monitorem"
         },
         {
           "id": "compact",
-          "title": "Menší pracovní místo",
-          "body": "Notebook na poličce, klávesnice před vámi. Telefon a drobnosti mají vlastní místo, poznámky zůstávají po ruce.",
+          "title": "Notebook na menším stole",
+          "body": "Notebook je na poličce, samostatná klávesnice před ní. Vedle telefonu tak zůstává místo i na rozepsané poznámky.",
           "parts": [
             "Notebook",
-            "Stojánek Stand",
-            "Poznámky po ruce"
+            "Stojánek na telefon",
+            "Místo na poznámky"
           ],
           "image": "kanso-link-compact.webp",
-          "alt": "Studie kompaktního pracovního místa s notebookem a modulární poličkou.",
-          "mailLabel": "Kanso-Link — menší pracovní místo"
+          "alt": "Návrh menšího stolu s notebookem na poličce a samostatnou klávesnicí.",
+          "mailLabel": "Kanso-Link — menší stůl s notebookem"
         },
         {
           "id": "evening",
-          "title": "Večer u stolu",
-          "body": "Monitor vypnutý, zápisník otevřený. Klávesnice je pod poličkou a volná plocha slouží psaní nebo čtení.",
+          "title": "Psaní a čtení",
+          "body": "Klávesnici zasunete pod poličku a před sebou máte místo na knihu nebo zápisník. Drobnosti zůstávají na tácku.",
           "parts": [
             "Zápisník",
-            "Tray na drobnosti",
-            "Volná plocha"
+            "Tácek na drobnosti",
+            "Volná plocha stolu"
           ],
           "image": "kanso-link-evening.webp",
-          "alt": "Studie sestavy Kanso-Link ve večerním světle s prostorem na psaní.",
-          "mailLabel": "Kanso-Link — večer u stolu"
+          "alt": "Návrh stolu s poličkou Kanso-Link a otevřeným zápisníkem ve večerním světle.",
+          "mailLabel": "Kanso-Link — psaní a čtení"
         }
       ]
     },
     "modules": {
-      "eyebrow": "Jednotlivé části",
-      "title": "Odkládání, telefon, nabíjení.",
-      "intro": "Navrhované vložky sdílejí čtvercový tvar a místo v přední části poličky.",
+      "eyebrow": "Tři výměnné moduly",
+      "title": "Tácek, stojánek a nabíjení",
+      "intro": "Všechny tři moduly mají mít stejně velkou čtvercovou základnu. Díky tomu je půjde v přední části poličky přesouvat a měnit.",
       "items": [
         {
           "id": "tray",
           "name": "Tray",
-          "title": "Místo na drobnosti.",
-          "body": "Mělký tácek na klíče, pouzdro se sluchátky a další drobnosti, které chcete mít po ruce.",
-          "stage": "Návrh modulu"
+          "title": "Tácek na drobnosti",
+          "body": "Na klíče, pouzdro od sluchátek nebo cokoli, co jinak hledáte po stole. Tácek bude možné z poličky vyjmout.",
+          "stage": "Zatím návrh"
         },
         {
           "id": "stand",
           "name": "Stand",
-          "title": "Telefon v dosahu.",
-          "body": "Samostatný stojánek pro telefon. Jeho polohu lze v návrhu přizpůsobit rozložení stolu.",
-          "stage": "Návrh modulu"
+          "title": "Stojánek na telefon",
+          "body": "Telefon si postavíte tam, kde na něj dobře uvidíte. Pro stojánek počítáme se stejnými pozicemi jako pro ostatní moduly.",
+          "stage": "Zatím návrh"
         },
         {
           "id": "power",
           "name": "Power",
-          "title": "Plochá nabíjecí vložka.",
-          "body": "Zamýšlený modul pro nabíjení. Elektroniku a způsob napájení řešíme v dalším vývoji.",
-          "stage": "Funkce k ověření"
+          "title": "Modul pro nabíjení",
+          "body": "Do poličky chceme přidat i nabíjení. Jak bude fungovat a odkud povede napájení, ještě řešíme.",
+          "stage": "Technické řešení připravujeme"
         }
       ]
     },
     "exchange": {
-      "eyebrow": "Princip výměny",
-      "title": "Změnit díl, zachovat sestavu.",
-      "body": "Studie ukazuje zamýšlenou výměnu prvku v přední části poličky.",
+      "eyebrow": "Jak se mají moduly měnit",
+      "title": "Proč navrhujeme vyměnitelné díly",
+      "body": "Jeden modul vyjmete a místo něj vložíte jiný. Způsob uchycení ještě vyzkoušíme na prototypu.",
       "steps": [
         "Vyjmout modul",
-        "Vybrat jiné použití",
-        "Vložit do volné pozice"
+        "Vybrat jiný",
+        "Vložit jej na místo"
       ]
     },
     "materials": {
-      "eyebrow": "Materiály a konstrukce",
-      "title": "Dřevo na povrchu. Kov v detailech.",
-      "intro": "Materiálový návrh spojuje světlou plochu s černými prvky.",
+      "eyebrow": "Z čeho má sestava být",
+      "title": "Jasanová dýha, překližka a černý hliník",
+      "intro": "Poličku navrhujeme z překližky s jasanovou dýhou. Doplňují ji matně černé podpěry a moduly.",
       "items": [
         {
           "title": "Jasanová dýha",
-          "body": "Kresba dřeva na horní ploše poličky."
+          "body": "Vrstva pravého dřeva na povrchu poličky."
         },
         {
           "title": "Březová překližka",
-          "body": "Vrstvený základ pod dýhou tvoří tělo poličky."
+          "body": "Nosná deska pod dýhou. Na hranách jsou vidět jednotlivé vrstvy překližky."
         },
         {
           "title": "Matně černý hliník",
-          "body": "Zamýšlený materiál podpěr, rozhraní a modulů. Přesné spojení dílů se ověří na prototypu."
+          "body": "Počítáme s ním na podpěry a moduly. Jak se budou jednotlivé díly spojovat, ověříme na prototypu."
         }
       ]
     },
     "feedback": {
-      "eyebrow": "Váš pracovní stůl",
-      "title": "Kde by vám Kanso-Link dával smysl?",
-      "body": "Vyberte použití a napište, co potřebujete mít po ruce.",
-      "label": "Zajímá mě",
-      "cta": "Napsat k návrhu",
-      "note": "Otevře e-mailovou aplikaci.",
+      "eyebrow": "Zajímá nás, jak pracujete",
+      "title": "Jak si chcete uspořádat stůl?",
+      "body": "Napište nám, co na stole používáte a co byste chtěli změnit. Vaše zkušenosti nám pomohou návrh dopracovat.",
+      "label": "K čemu stůl používáte?",
+      "cta": "Napsat nám",
+      "note": "Otevře se rozepsaný e-mail, který můžete upravit.",
       "options": [
         {
-          "label": "Sestava k monitoru",
-          "body": "Zajímá mě Kanso-Link pro práci s monitorem a klávesnicí.\n\nNa stole obvykle používám: \nNejvíc by mi pomohlo: "
+          "label": "Práce na počítači",
+          "body": "Dobrý den,\n\nzaujal mě Kanso-Link. U stolu používám monitor a samostatnou klávesnici.\n\nNa stole mám také: \nPotřebuji změnit: \n\nDěkuji."
         },
         {
-          "label": "Menší místo s notebookem",
-          "body": "Zajímá mě Kanso-Link pro menší stůl s notebookem.\n\nNa stole obvykle používám: \nNejvíc by mi pomohlo: "
+          "label": "Práce na notebooku",
+          "body": "Dobrý den,\n\nzaujal mě Kanso-Link. Pracuji na notebooku a mám menší stůl.\n\nNa stole mám také: \nPotřebuji změnit: \n\nDěkuji."
         },
         {
           "label": "Psaní a čtení",
-          "body": "Zajímá mě Kanso-Link pro psaní, čtení a práci s papírem.\n\nNa stole obvykle používám: \nNejvíc by mi pomohlo: "
+          "body": "Dobrý den,\n\nzaujal mě Kanso-Link. U stolu hlavně píšu a čtu.\n\nNa stole mám také: \nPotřebuji změnit: \n\nDěkuji."
         },
         {
-          "label": "Vlastní uspořádání",
-          "body": "Zajímá mě Kanso-Link pro jiné uspořádání pracovního místa.\n\nNa stole obvykle používám: \nNejvíc by mi pomohlo: "
+          "label": "Něco jiného",
+          "body": "Dobrý den,\n\nzaujal mě Kanso-Link. Mám pro něj jiné využití.\n\nNa stole mám také: \nPotřebuji změnit: \n\nDěkuji."
         }
       ]
     },
     "gallery": {
-      "title": "Galerie návrhu",
-      "open": "Zvětšit vizualizaci",
+      "title": "Prohlédněte si návrh",
+      "open": "Zvětšit obrázek",
       "close": "Zavřít",
       "prev": "Předchozí obrázek",
       "next": "Další obrázek"
     },
     "imageAlts": {
-      "workspace": "Kanso-Link v pracovním prostředí s monitorem a moduly v přední části poličky.",
-      "modules": "Návrhy tří modulů: mělký tácek Tray, telefonní stojánek Stand a plochá vložka Power.",
-      "change": "Studie vyjmutí čtvercového modulu ze zapuštěné pozice v přední části poličky.",
-      "compact": "Kompaktní pracovní sestava s notebookem, telefonem a dřevěnou poličkou.",
-      "evening": "Sestava Kanso-Link ve večerním osvětlení s místem pro poznámky.",
-      "detail": "Detail jasanové dýhy, vrstvené překližky a černých prvků Stand a Tray."
+      "workspace": "Návrh Kanso-Link s monitorem na dřevěné poličce a moduly v její přední části.",
+      "modules": "Tři navržené moduly: tácek Tray, stojánek na telefon Stand a nabíjecí modul Power.",
+      "change": "Ukázka vyjmutí čtvercového modulu z přední části poličky.",
+      "compact": "Návrh menšího stolu s notebookem, telefonem a poličkou Kanso-Link.",
+      "evening": "Návrh sestavy Kanso-Link s otevřeným zápisníkem ve večerním světle.",
+      "detail": "Detail jasanové dýhy, vrstev překližky a černého stojánku Stand s táckem Tray."
     }
   },
   "en": {

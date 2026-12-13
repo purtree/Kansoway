@@ -5,9 +5,9 @@ export const editions = {
       "Best of World",
       "Collection."
     ],
-    "intro": "Vybíráme předměty z různých částí světa pro domov, práci a cesty. Vedle Best of World připravujeme autorskou Art Collection a vlastní produktové návrhy ve Studiu.",
-    "cta": "Prohlédnout výběr",
-    "secondaryCta": "První drop a sady",
+    "intro": "Po světě hledáme dobře udělané věci do domácnosti, na pracovní stůl i na cesty. Začínáme ručníky. Vedle nich připravujeme autorskou Art Collection a vlastní návrhy ve Studiu.",
+    "cta": "Prohlédnout kolekce",
+    "secondaryCta": "První drop: ručníky",
     "nav": [
       "Best of World",
       "Dropy a sady",
@@ -18,40 +18,40 @@ export const editions = {
       {
         "id": "collection",
         "label": "Best of World Collection",
-        "text": "Výběr textilu, keramiky a dalších předmětů podle materiálu, původu a použití."
+        "text": "Ručníky, keramika a další věci do domácnosti od výrobců z různých koutů světa."
       },
       {
         "id": "art",
         "label": "Art Collection",
-        "text": "Samostatná autorská kolekce. Její podobu zatím připravujeme."
+        "text": "Připravujeme samostatnou autorskou kolekci. Tady je první náznak její podoby."
       },
       {
         "id": "studio",
         "label": "Studio",
-        "text": "Vlastní produktové návrhy. Prvním konceptem je modulární systém Kanso-Link."
+        "text": "Tady vznikají naše vlastní návrhy. Začínáme sestavou Kanso-Link na pracovní stůl."
       }
     ],
-    "worldLabel": "Výběr ze světa",
-    "worldHeading": "Místa, materiály a jejich použití.",
-    "worldIntro": "Šest oblastí tvoří mapu našeho výběru. V každé hledáme konkrétní předměty, které mají v kolekci svůj důvod. První na řadě je koupelnový textil.",
-    "originLabel": "Původ a směr výběru",
-    "originNote": "Obrázky jsou materiálové studie; oblasti ukazují směr výběru, nikoli potvrzený původ zobrazených výrobků.",
+    "worldLabel": "Best of World Collection",
+    "worldHeading": "Kde hledáme a co nás zajímá",
+    "worldIntro": "První kolekce bude patřit koupelně. Už teď ale hledáme i keramiku, len a doplňky na stůl. Tady je přehled míst, která nás zajímají.",
+    "originLabel": "Místa a připravované výrobky",
+    "originNote": "Obrázky jsou ilustrační. Ukazujeme, kde chceme vybírat; konkrétní výrobky ani jejich původ ještě nejsou potvrzené.",
     "regions": [
       {
         "id": "ehime",
         "name": "Ehime",
         "country": "Japonsko",
-        "title": "Koupelnový textil",
-        "text": "V oblasti Imabari hledáme ručníky a osušky pro první kolekci. U vzorků chceme porovnat savost, schnutí i chování po praní.",
+        "title": "Ručníky a osušky",
+        "text": "Ručníky pro první kolekci hledáme v okolí Imabari. U vzorků chceme porovnat, jak sají, jak rychle schnou na háčku a jak vypadají po několika praních.",
         "items": [
           "Osušky",
           "Ručníky na ruce",
           "Malé ručníky"
         ],
         "image": "daily-study.webp",
-        "alt": "Materiálová studie: ruce upravují složený bavlněný ručník na dřevěné desce.",
+        "alt": "Ruce skládají bavlněný ručník na dřevěné desce.",
         "link": "#drops",
-        "linkLabel": "Prohlédnout první drop",
+        "linkLabel": "Podívat se na první drop",
         "topic": "Ručníky"
       },
       {
@@ -59,33 +59,33 @@ export const editions = {
         "name": "Kjóto",
         "country": "Japonsko",
         "title": "Keramika a papír",
-        "text": "Misky, šálky a papírnictví pro stolování i psaní. Zajímá nás práce s povrchem, tvar do ruky a předměty, které se dobře používají každý den.",
+        "text": "U keramiky chceme vyzkoušet, jak sedí v ruce a jak se myje. U zápisníku nás zajímá papír i to, jestli se dobře otevírá. Pro tuto část kolekce hledáme inspiraci v Kjótu.",
         "items": [
           "Misky",
           "Šálky",
           "Zápisníky"
         ],
         "image": "kitchen-study.webp",
-        "alt": "Materiálová studie tmavé keramické misky a šálku na lněném prostírání.",
+        "alt": "Tmavá keramická miska a šálek na lněném prostírání.",
         "link": "#packages",
-        "linkLabel": "Prohlédnout návrhy sad",
+        "linkLabel": "Podívat se na chystané sady",
         "topic": "Keramika a papír"
       },
       {
         "id": "bohemia",
         "name": "Bohemia",
         "country": "Česko a EU",
-        "title": "Len a domácí doplňky",
-        "text": "V českém a evropském směru začínáme u lnu a jednoduchých domácích doplňků. Důležitý je pro nás povrch, údržba a možnost sladit je s ostatní kolekcí.",
+        "title": "Len a doplňky do domácnosti",
+        "text": "Len a drobné doplňky hledáme i u českých a evropských výrobců. Chceme vybrat prostírání, utěrky a dřevěné doplňky, které spolu budou dobře vypadat a snadno se udržovat.",
         "items": [
           "Lněný textil",
           "Prostírání",
           "Dřevěné doplňky"
         ],
         "image": "linen-study.webp",
-        "alt": "Ilustrační materiálová studie textilu přehozeného přes dřevěnou lavici.",
+        "alt": "Světlý textil přehozený přes dřevěnou lavici.",
         "link": "#packages",
-        "linkLabel": "Prohlédnout návrhy sad",
+        "linkLabel": "Podívat se na chystané sady",
         "topic": "Len a doplňky"
       },
       {
@@ -93,61 +93,61 @@ export const editions = {
         "name": "Zhejiang",
         "country": "Čína",
         "title": "Bambus a porcelán",
-        "text": "Drobnými předměty pro kuchyň a stůl chceme rozšířit praktickou část výběru. Uvažujeme o bambusu a porcelánu s jednoduchým tvarem a srozumitelnou péčí.",
+        "text": "Pro kuchyň zvažujeme bambusová prkénka, podložky a porcelánové misky. Při výběru bude záležet na tvaru, zpracování i na tom, jak se čistí a ukládají.",
         "items": [
           "Bambusová prkénka",
           "Podložky",
           "Porcelánové misky"
         ],
         "image": "zhejiang-study.webp",
-        "alt": "Materiálová studie bambusového podnosu se světlou porcelánovou miskou a šálkem.",
+        "alt": "Bambusový podnos se světlou porcelánovou miskou a šálkem.",
         "link": "#packages",
-        "linkLabel": "Prohlédnout návrhy sad",
+        "linkLabel": "Podívat se na chystané sady",
         "topic": "Bambus a porcelán"
       },
       {
         "id": "guangdong",
         "name": "Guangdong",
         "country": "Čína",
-        "title": "Technologie pro pracovní prostor",
-        "text": "Pozdější směr pro vybrané funkční doplňky na stůl. Zajímá nás jednoduchá obsluha a skutečný přínos. Vlastní koncept Kanso-Link rozvíjíme samostatně ve Studiu.",
+        "title": "Vybavení na pracovní stůl",
+        "text": "Později chceme přidat i lampičky a nabíjecí doplňky. Bude nás zajímat, jak se ovládají a kam schovat kabely. Vlastní sestavu Kanso-Link mezitím navrhujeme ve Studiu.",
         "items": [
-          "Stolní osvětlení",
-          "Nabíjecí prvky",
-          "Pracovní doplňky"
+          "Stolní lampičky",
+          "Nabíjecí doplňky",
+          "Doplňky na stůl"
         ],
         "image": "kanso-link-modules.webp",
-        "alt": "Návrhy tří modulů: mělký tácek Tray, telefonní stojánek Stand a plochá vložka Power.",
+        "alt": "Návrhy tří modulů: tácek Tray, stojánek na telefon Stand a nabíjecí modul Power.",
         "link": "#studio",
-        "linkLabel": "Nahlédnout do Studia",
-        "topic": "Pracovní technologie"
+        "linkLabel": "Podívat se na Kanso-Link",
+        "topic": "Vybavení na stůl"
       },
       {
         "id": "visayas",
         "name": "Visayas",
         "country": "Filipíny",
-        "title": "Rostlinná vlákna a tkané doplňky",
-        "text": "V tomto směru nás zajímá tkaný textil a rostlinná vlákna. U budoucích vzorků chceme poznat strukturu, způsob výroby a nároky na běžnou údržbu.",
+        "title": "Tkané doplňky do domácnosti",
+        "text": "Na Filipínách nás zajímají tkané doplňky z rostlinných vláken. Pro domácnost zvažujeme prostírání, povlaky a menší textilní doplňky. U vzorků chceme zjistit, co vydrží a jak se čistí.",
         "items": [
           "Tkané prostírání",
           "Textilní povlaky",
           "Bytové doplňky"
         ],
         "image": "bedroom-study.webp",
-        "alt": "Ilustrační materiálová studie polštáře a textilu se zřetelnou strukturou.",
+        "alt": "Lněný polštář a přehoz s dobře viditelnou strukturou látky.",
         "link": "#packages",
-        "linkLabel": "Prohlédnout návrhy sad",
-        "topic": "Tkané materiály"
+        "linkLabel": "Podívat se na chystané sady",
+        "topic": "Tkané doplňky"
       }
     ],
     "drop": {
-      "eyebrow": "Drop 001 · první výběr",
+      "eyebrow": "Drop 001 · první kolekce",
       "title": "Koupelna",
-      "intro": "Osuška, ručník na ruce a malý ručník. První výběr pro koupelnu připravujeme jako jednotlivé kusy i společnou sadu.",
-      "status": "Výběr se připravuje",
+      "intro": "Začínáme třemi velikostmi ručníků: osuškou, ručníkem na ruce a malým ručníkem na obličej či pro hosty. Počítáme s jednotlivými kusy i sladěnou sadou.",
+      "status": "Připravujeme první kolekci",
       "cta": "Prohlédnout první drop",
       "detailTitle": "Koupelnová sada",
-      "detailText": "Osuška, ručník na ruce a malý ručník mají pokrýt běžné použití doma. Sadu chceme sestavit ze stejné řady, aby spolu její jednotlivé kusy fungovaly.",
+      "detailText": "Do sady vybíráme tři velikosti ze stejné řady. Každou z nich chceme nabídnout i samostatně, abyste mohli doplnit právě tu, kterou potřebujete.",
       "sizes": [
         {
           "name": "Osuška",
@@ -155,129 +155,129 @@ export const editions = {
         },
         {
           "name": "Ručník na ruce",
-          "use": "Ke každodennímu použití u umyvadla."
+          "use": "K umyvadlu."
         },
         {
           "name": "Malý ručník",
           "use": "Na obličej nebo pro hosty."
         }
       ],
-      "note": "Konkrétní výrobky, barvy a podmínky uvedení doplníme po dokončení výběru."
+      "note": "Barvy, rozměry a ceny zveřejníme, až dokončíme výběr."
     },
     "packages": {
       "eyebrow": "Sady a sestavy",
-      "title": "Co patří k sobě.",
-      "intro": "Sady skládáme kolem konkrétního používání. Koupelnová sada navazuje na první drop; sestavy ke stolu a k práci ukazují další směr.",
-      "contentLabel": "Navrhovaný obsah",
-      "whyLabel": "Proč tato kombinace",
-      "interestLabel": "Napsat nám o sadě",
+      "title": "Jednotlivě i v sadě",
+      "intro": "Do sad vybíráme věci, které spolu běžně používáte. Nejdřív připravujeme ručníky do koupelny, později chceme přidat sadu ke snídani a drobnosti na pracovní stůl.",
+      "contentLabel": "Co bude v sadě",
+      "whyLabel": "Proč právě spolu",
+      "interestLabel": "Zeptat se na sadu",
       "state": "Sady v přípravě",
       "items": [
         {
           "id": "towel-set",
           "name": "Koupelnová sada",
           "way": "The Morning Way",
-          "state": "První připravovaná sada",
+          "state": "Připravujeme jako první",
           "image": "towel-set-study.webp",
-          "alt": "Materiálová studie koupelnové sady se třemi ručníky: velkým, středním a malým.",
-          "description": "Tři textilní kusy pro běžné používání v koupelně. Sada navazuje na samostatně připravované velikosti prvního dropu.",
+          "alt": "Tři ručníky do koupelny: osuška, ručník na ruce a malý ručník.",
+          "description": "Osuška po sprše, ručník k umyvadlu a malý ručník na obličej nebo pro hosty. Tři velikosti ze stejné řady.",
           "components": [
             "Osuška",
             "Ručník na ruce",
             "Malý ručník"
           ],
-          "reason": "Každý rozměr má jiné použití; společná řada usnadňuje výběr i doplnění jednotlivých kusů."
+          "reason": "Každou velikost chceme nabídnout i zvlášť, abyste mohli dokoupit ručník, který používáte nejčastěji."
         },
         {
           "id": "table-set",
           "name": "Sada ke stolu",
           "way": "The Nourishment Way",
-          "state": "Návrh sestavy",
+          "state": "Plánujeme",
           "image": "kitchen-study.webp",
-          "alt": "Ilustrační studie misky, šálku a lněného prostírání.",
-          "description": "Miska, šálek a lněné prostírání jako malá sestava pro snídani nebo chvíli u stolu.",
+          "alt": "Keramická miska a šálek na lněném prostírání.",
+          "description": "Miska na snídani, šálek na kávu a lněné prostírání. Sada pro jednoho ke každodennímu stolování.",
           "components": [
             "Keramická miska",
             "Šálek",
             "Lněné prostírání"
           ],
-          "reason": "Tvar keramiky a povrch textilu chceme vybírat společně, aby sestava fungovala při používání i údržbě."
+          "reason": "Misku, šálek a prostírání chceme vybrat společně, aby k sobě seděly velikostí, barvou i materiálem."
         },
         {
           "id": "focus-set",
           "name": "Sada pro práci",
           "way": "The Focus Way",
-          "state": "Návrh sestavy",
+          "state": "Plánujeme",
           "image": "focus-set-study.webp",
-          "alt": "Ilustrační studie zápisníku, černého pera a malého tmavého tácku na jasanové ploše.",
-          "description": "Zápisník, pero a odkládací tácek pro poznámky a drobnosti, které potřebujete mít po ruce.",
+          "alt": "Zápisník, černé pero a malý tmavý tácek na jasanové desce.",
+          "description": "Zápisník na poznámky, pero a tácek na drobnosti, které jinak zůstávají volně na stole.",
           "components": [
             "Zápisník",
             "Pero",
             "Odkládací tácek"
           ],
-          "reason": "Jednoduchá sestava pro psaní a uspořádání drobných předmětů na stole."
+          "reason": "Zápisník a pero chceme doplnit táckem, kam odložíte třeba klíče nebo sluchátka."
         }
       ],
-      "giftTitle": "Dárkové provedení",
-      "giftText": "Dárkové provedení připravujeme ze stejných užitečných kusů. Obal je má chránit a přehledně představit, bez přidaných předmětů jen na vyplnění krabice."
+      "giftTitle": "Také jako dárek",
+      "giftText": "Sady připravujeme i v dárkovém balení. Uvnitř budou stejné výrobky jako v běžné nabídce. Krabici navrhneme tak, aby je chránila při přepravě a dobře vypadala při předání."
     },
     "art": {
       "eyebrow": "KANSO WAY / ART",
       "title": "Art\nCollection.",
-      "text": "Vedle předmětů pro každý den vzniká Art Collection. Prostor pro autorský pohled a samostatná uvedení.",
+      "text": "Vedle vybavení do domácnosti připravujeme i autorskou kolekci. Zatím ukazujeme první představu její podoby. Konkrétní díla představíme později.",
       "status": "První kolekci připravujeme",
-      "cta": "Napsat nám o Art Collection",
-      "caption": "Vizuální směr připravované autorské kolekce.",
-      "alt": "Abstraktní kompozice vínového, přírodního a grafitového papíru ve výrazném bočním světle."
+      "cta": "Zeptat se na Art Collection",
+      "caption": "První návrh podoby Art Collection",
+      "alt": "Abstraktní kompozice vínového, přírodního a tmavě šedého papíru nasvícená ze strany."
     },
     "preorder": {
-      "eyebrow": "Uvedení kolekcí",
-      "title": "Dropy a předobjednávky.",
-      "intro": "Nové výběry budeme uvádět postupně. Některé se stanou stálicemi, jiné vzniknou pro jednu edici.",
+      "eyebrow": "Jak budeme kolekce uvádět",
+      "title": "Dropy a předobjednávky",
+      "intro": "Kolekci budeme rozšiřovat po menších dropech. Některé výrobky chceme nabízet dlouhodobě, jiné vyjdou jen v jedné edici.",
       "steps": [
         {
           "title": "Nový drop",
-          "text": "Výběr předmětů spojených materiálem, místem nebo autorským tématem."
+          "text": "V každém dropu představíme menší kolekci, kterou spojuje materiál, místo nebo autorský nápad."
         },
         {
           "title": "Jednotlivě i v sadě",
-          "text": "Samostatný kus, sladěná sestava nebo dárkové provedení. Vždy s jasně uvedeným obsahem."
+          "text": "Vyberete si jednotlivý kus, celou sadu nebo dárkové balení. U každé možnosti najdete přesně uvedený obsah."
         },
         {
           "title": "Předobjednávka",
-          "text": "U vybraných uvedení bude možné objednat předem, s uvedenou cenou, způsobem platby a termínem odeslání."
+          "text": "Některé kolekce půjde objednat předem. Než předobjednávky otevřeme, zveřejníme cenu, podmínky platby a termín odeslání."
         }
       ],
-      "status": "Předobjednávky zatím nejsou otevřené.",
-      "cta": "Napsat nám o uvedení",
-      "mailNote": "Otevře e-mailovou aplikaci."
+      "status": "Předobjednávky zatím nepřijímáme.",
+      "cta": "Zeptat se na první kolekci",
+      "mailNote": "Otevře se vaše e-mailová aplikace."
     },
     "about": {
       "label": "Kanso Way by STILLMA",
-      "title": "Jak vybíráme a co navrhujeme.",
-      "intro": "Kanso Way je produktová značka STILLMA. Pro kolekce pod vlastní značkou vybíráme materiály, řemeslné postupy a výrobce z různých částí světa.",
-      "text": "Best of World přináší výběr ze světa. Art Collection otevírá autorský směr a Studio vlastní produktový design. The Ways tyto předměty spojují podle toho, jak je používáme doma, při práci a na cestách.",
+      "title": "Co stojí za Kanso Way",
+      "intro": "Kanso Way patří pod STILLMA. Pro vlastní kolekce hledáme výrobce a materiály v různých částech světa. Zajímá nás, jak jsou věci udělané a jak se používají.",
+      "text": "Best of World je náš výběr ze světa, Art Collection autorská řada. Ve Studiu navrhujeme vlastní výrobky, začínáme sestavou Kanso-Link. The Ways označují oblasti, pro které věci vybíráme: koupelnu, stolování, práci, ložnici a cestování.",
       "principles": [
         [
           "Původ",
-          "Kdo předmět vyrábí, z čeho vzniká a co o jeho původu skutečně víme."
+          "Chceme vědět, kdo výrobek dělá, z čeho a kde. Tyto informace pak uvedeme u každého kusu."
         ],
         [
           "Použití",
-          "Jak se drží, používá a udržuje. Co přináší samostatně i v sadě."
+          "Zajímá nás, jak se věc drží, používá a čistí. Podle toho chceme vybírat konkrétní výrobky."
         ],
         [
           "Životnost",
-          "Chceme usnadnit péči a doplnění jednotlivých kusů. U vlastních návrhů zkoumáme výměnu opotřebených částí."
+          "U každého výrobku chceme vysvětlit, jak o něj pečovat. U vlastních návrhů řešíme také výměnu dílů, které se časem opotřebují."
         ]
       ]
     },
-    "footerText": "Výběr ze světa. Autorské kolekce. Vlastní návrhy.",
-    "footerNote": "Kolekce jsou v přípravě. Vizuály představují materiálové a konceptové studie.",
+    "footerText": "Výběr ze světa, autorské kolekce a vlastní návrhy.",
+    "footerNote": "Kolekce připravujeme. Obrázky jsou ilustrační a ukazují, jak by mohly vypadat.",
     "contact": {
-      "title": "Co vás na Kanso Way zajímá?",
-      "text": "Napište nám, kterou kolekci chcete poznat blíž. Téma se přidá do rozepsaného e-mailu.",
+      "title": "Chcete vědět víc?",
+      "text": "Vyberte si kolekci, na kterou se chcete zeptat, a napište nám.",
       "topicsLabel": "Vyberte téma",
       "topics": [
         {
@@ -297,8 +297,8 @@ export const editions = {
           "label": "Best of World Collection"
         }
       ],
-      "button": "Rozepsat e-mail",
-      "note": "Otevře e-mailovou aplikaci. Zprávu odešlete sami; nevzniká objednávka ani rezervace."
+      "button": "Napsat e-mail",
+      "note": "Otevře se vaše e-mailová aplikace s připravenou zprávou. Její odeslání není objednávkou."
     }
   },
   "en": {
