@@ -1,0 +1,11 @@
+{
+  "name": "kanso-way",
+  "version": "5.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "PUBLIC_SITE=1 SITE_ORIGIN=https://www.kansoway.com node build.mjs",
+    "check": "PUBLIC_SITE=1 SITE_ORIGIN=https://www.kansoway.com python3 check.py"
+  }
+}
