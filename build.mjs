@@ -18,7 +18,7 @@ if(!['http:','https:'].includes(siteOrigin.protocol)||siteOrigin.pathname!=='/'|
 const origin=siteOrigin.origin;
 const langLabels={cs:'Čeština',en:'English',de:'Deutsch'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const breaks=s=>esc(s).replace(/\n/g,'<br>');
+const breaks=s=>esc(s).replace(/\n/g,'<br> ');
 const base=l=>l==='cs'?'./':'../';
 const findArticle=(l,id)=>articles[l].find(a=>a.id===id);
 const page=(l,key=null)=>{
