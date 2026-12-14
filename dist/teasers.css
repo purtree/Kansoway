@@ -74,3 +74,24 @@
   .kw-art-feature-caption>span:last-child{font-size:.78rem}
 }
 @media (prefers-reduced-motion:reduce){.kw-art-feature img{transition:none}.kw-art-feature:hover img{transform:none}}
+
+
+/* KANSO-LINK — Art Edition as first-generation product direction */
+.kw-art-splash{background:#242824;color:#f2f1e9;padding:clamp(64px,7.7vw,118px) 0}
+.kw-art-splash-layout{display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);gap:clamp(36px,6.1vw,98px);align-items:center}
+.kw-art-splash-copy{min-width:0}
+.kw-art-splash-copy>.eyebrow{color:#d1beb4;margin-bottom:19px}
+.kw-art-splash-copy h2{color:#f3f2ec;line-height:1.04;font-size:clamp(2.6rem,4.7vw,5.1rem);max-width:13ch;overflow-wrap:normal}
+.kw-art-splash-lead{font-size:clamp(1rem,1.28vw,1.14rem);line-height:1.67;max-width:49ch;color:#d4d8cf;margin-top:27px}
+.kw-art-splash-features{margin:38px 0 15px;border-top:1px solid #59605a}
+.kw-art-splash-features>div{display:grid;grid-template-columns:27px minmax(0,1fr);gap:16px;border-bottom:1px solid #59605a;padding:15px 0 17px}
+.kw-art-number{font-size:.77rem;line-height:1.4;color:#c5b5a6;padding-top:3px}
+.kw-art-splash-features h3{color:#f3f2ec;font-size:clamp(1.13rem,1.52vw,1.5rem);letter-spacing:-.03em}
+.kw-art-splash-features p{font-size:.88rem;color:#c5cfc5;margin-top:6px;line-height:1.55}
+.kw-art-splash-copy .text-link{color:#f3f2ec;margin-top:10px}
+.kw-art-splash-note{font-size:.76rem;line-height:1.6;color:#b0b9b1;max-width:49ch;margin-top:20px}
+.kw-art-splash-figure{min-width:0}
+.kw-art-splash-figure img{background:#282d2b;width:100%;height:auto;aspect-ratio:1.38;object-fit:cover}
+.kw-art-splash-figure figcaption{color:#d1d6ce;font-size:.81rem;margin-top:14px;max-width:68ch}
+@media (max-width:900px){.kw-art-splash-layout{grid-template-columns:1fr;gap:32px}.kw-art-splash-copy h2{max-width:17ch}.kw-art-splash-lead{max-width:63ch}.kw-art-splash-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;border-top:1px solid #59605a;padding-top:16px;margin:29px 0 16px}.kw-art-splash-features>div{grid-template-columns:1fr;border:0;padding:0;gap:7px}.kw-art-splash-features p{max-width:21ch}.kw-art-splash-figure img{aspect-ratio:1.65}}
+@media (max-width:600px){.kw-art-splash{padding:53px 0 60px}.kw-art-splash-copy h2{font-size:clamp(2.4rem,9.4vw,3.8rem)}.kw-art-splash-lead{margin-top:20px}.kw-art-splash-features{grid-template-columns:1fr;gap:0;padding-top:0;margin:29px 0 13px}.kw-art-splash-features>div{grid-template-columns:24px minmax(0,1fr);gap:12px;padding:13px 0 15px;border-bottom:1px solid #59605a}.kw-art-splash-features p{max-width:unset}.kw-art-splash-figure img{aspect-ratio:1.18}.kw-art-splash-figure figcaption{font-size:.75rem}}

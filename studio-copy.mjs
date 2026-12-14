@@ -1,23 +1,20 @@
 export const studioCopy = {
   "cs": {
     "title": "Kanso-Link",
-    "metaTitle": "Kanso-Link — návrh poličky pod monitor | Kanso Way",
+    "metaTitle": "Kanso-Link — Art Collection a doplňky | Kanso Way",
     "back": "Zpět na Kanso Way",
     "eyebrow": "KANSO WAY / STUDIO",
-    "lead": "Polička pod monitor s výměnnými moduly",
-    "intro": "Navrhujeme poličku, pod kterou schováte klávesnici a na které budou mít drobnosti své místo. Ve studiích ukazujeme tácek, stojánek na telefon i možnost nabíjení. Elektroniku chceme řešit až po ověření konstrukce.",
-    "moduleCta": "Prohlédnout moduly",
-    "useCta": "Jak může vypadat váš stůl",
-    "conceptNote": "Zatím jde o návrh. Na prototypu teprve vyzkoušíme, jak budou díly držet pohromadě a fungovat.",
+    "lead": "Art Collection a výměnné doplňky pro pracovní stůl.",
+    "intro": "První verzi Kanso-Linku si umíme představit úplně bez elektřiny. Základem by byla dřevěná polička s vyměnitelnými autorskými prvky a praktickými doplňky. Nabíjení a další elektroniku necháváme na později.",
+    "moduleCta": "Prohlédnout Art Collection",
+    "useCta": "Ukázat doplňky",
+    "conceptNote": "Zatím jde o výtvarné a konstrukční studie. Výrobky nejsou v prodeji ani v předobjednávce; uchycení a povrchy ještě musí projít zkouškami.",
     "home": {
-      "heading": "Polička pod monitor s výměnnými doplňky",
-      "intro": "Navrhujeme poličku, pod kterou schováte klávesnici. Telefon a drobnosti budou mít místo v modulech, které si můžete přeskládat podle potřeby.",
-      "benefits": [
-        "Místo na klávesnici",
-        "Tácek a stojánek",
-        "Výměnné moduly"
-      ],
-      "cta": "Prohlédnout Kanso-Link"
+      "heading": "Art Collection, která patří přímo na pracovní stůl.",
+      "intro": "Kanso-Link chceme začít autorskými záslepkami a praktickými doplňky. První generace může fungovat bez napájení — přednost má kvalitní konstrukce, materiály a možnost měnit vzhled.",
+      "benefits": ["Autorské záslepky","Vyměnitelné doplňky","Bez napájení v první verzi"],
+      "cta": "Prohlédnout Art Collection a doplňky",
+      "previewTitle": "Pracovní sestava Kanso-Link"
     },
     "scenes": {
       "eyebrow": "Jak ji využít",
@@ -67,32 +64,32 @@ export const studioCopy = {
       ]
     },
     "modules": {
-      "eyebrow": "Tři výměnné moduly",
-      "title": "Tácek, stojánek a nabíjení",
-      "intro": "V návrhu mají moduly stejný čtvercový půdorys, aby je bylo možné přeskupovat. Rozměry a způsob uchycení ještě musíme ověřit.",
-      "items": [
-        {
-          "id": "tray",
-          "name": "Tray",
-          "title": "Tácek na drobnosti",
-          "body": "Na klíče, pouzdro od sluchátek nebo cokoli, co jinak hledáte po stole. Tácek bude možné z poličky vyjmout.",
-          "stage": "Zatím návrh"
-        },
-        {
-          "id": "stand",
-          "name": "Stand",
-          "title": "Stojánek na telefon",
-          "body": "Telefon si postavíte tam, kde na něj dobře uvidíte. Pro stojánek počítáme se stejnými pozicemi jako pro ostatní moduly.",
-          "stage": "Zatím návrh"
-        },
-        {
-          "id": "power",
-          "name": "Power",
-          "title": "Modul pro nabíjení",
-          "body": "Do poličky chceme přidat i nabíjení. Jak bude fungovat a odkud povede napájení, ještě řešíme.",
-          "stage": "Technické řešení připravujeme"
-        }
-      ]
+        "eyebrow": "ZAMÝŠLENÁ PRVNÍ GENERACE / BEZ NAPÁJENÍ",
+        "title": "Autorské záslepky a doplňky. Bez elektroniky.",
+        "intro": "Jeden výměnný formát pro autorské záslepky a doplňky. Ukazujeme první tři návrhy; přesné provedení, uchycení a ceny zatím nejsou určené.",
+        "items": [
+            {
+                "id": "art",
+                "name": "Art Edition",
+                "title": "Autorský detail pro váš stůl",
+                "body": "Gravírovaný motiv, jemný reliéf nebo výměnná záslepka. Právě tady vidíme největší prostor pro vlastní design, umělecké spolupráce a malé tematické dropy.",
+                "stage": "Výtvarná studie — ještě nevyrábíme"
+            },
+            {
+                "id": "tray",
+                "name": "Tray",
+                "title": "Tácek na drobnosti",
+                "body": "Odložíte na něj klíče, sluchátka nebo jiné maličkosti. Chceme, aby šel snadno vyjmout a vyměnit za jiný modul.",
+                "stage": "Návrh příslušenství"
+            },
+            {
+                "id": "stand",
+                "name": "Stand",
+                "title": "Stojánek na telefon",
+                "body": "Jednoduchý stojánek pro telefon. Důležité bude, aby pevně držel, neviklal se a dal se přesunout podle toho, jak máte uspořádaný stůl.",
+                "stage": "Návrh příslušenství"
+            }
+        ]
     },
     "exchange": {
       "eyebrow": "Jak se mají moduly měnit",
@@ -124,30 +121,44 @@ export const studioCopy = {
       ]
     },
     "feedback": {
-      "eyebrow": "Zajímá nás, jak pracujete",
-      "title": "Jak si chcete uspořádat stůl?",
-      "body": "Napište nám, co na stole používáte a co byste chtěli změnit. Vaše zkušenosti nám pomohou návrh dopracovat.",
-      "label": "K čemu stůl používáte?",
-      "cta": "Napsat nám",
-      "note": "Otevře se rozepsaný e-mail, který můžete upravit.",
-      "options": [
-        {
-          "label": "Práce na počítači",
-          "body": "Dobrý den,\n\nzaujal mě Kanso-Link. U stolu používám monitor a samostatnou klávesnici.\n\nNa stole mám také: \nPotřebuji změnit: \n\nDěkuji."
-        },
-        {
-          "label": "Práce na notebooku",
-          "body": "Dobrý den,\n\nzaujal mě Kanso-Link. Pracuji na notebooku a mám menší stůl.\n\nNa stole mám také: \nPotřebuji změnit: \n\nDěkuji."
-        },
-        {
-          "label": "Psaní a čtení",
-          "body": "Dobrý den,\n\nzaujal mě Kanso-Link. U stolu hlavně píšu a čtu.\n\nNa stole mám také: \nPotřebuji změnit: \n\nDěkuji."
-        },
-        {
-          "label": "Něco jiného",
-          "body": "Dobrý den,\n\nzaujal mě Kanso-Link. Mám pro něj jiné využití.\n\nNa stole mám také: \nPotřebuji změnit: \n\nDěkuji."
-        }
-      ]
+        "eyebrow": "NÁZOR NA PRVNÍ KOLEKCI",
+        "title": "Co byste si na stůl vybrali?",
+        "body": "Zajímá nás, jestli vás víc oslovují autorské edice, nebo praktické doplňky. Napište, které motivy či funkce byste chtěli skutečně používat.",
+        "label": "Co vás zajímá?",
+        "cta": "Napsat nám",
+        "note": "Otevře se předvyplněný e-mail. Nejde o objednávku.",
+        "options": [
+            {
+                "value": "art",
+                "label": "Art Edition a autorské motivy",
+                "body": "Dobrý den,\n\nzaujaly mě autorské záslepky pro Kanso-Link.\n\nLíbil by se mi tento motiv nebo povrch:\nCo bych chtěl(a) vidět v první edici:\n\nDěkuji."
+            },
+            {
+                "value": "accessory",
+                "label": "Praktické doplňky",
+                "body": "Dobrý den,\n\nzaujalo mě příslušenství Kanso-Link bez elektroniky.\n\nNa stůl bych využil(a):\nCo by měl doplněk umět:\n\nDěkuji."
+            },
+            {
+                "value": "desk",
+                "label": "Práce s monitorem",
+                "body": "Dobrý den,\n\nzaujal mě Kanso-Link pro práci s monitorem.\n\nCo mám běžně na stole:\nCo bych chtěl(a) uklidit nebo vyměnit:\n\nDěkuji."
+            },
+            {
+                "value": "compact",
+                "label": "Menší stůl s notebookem",
+                "body": "Dobrý den,\n\nzaujal mě Kanso-Link na menší pracovní stůl.\n\nCo používám:\nKteré doplňky by se mi hodily:\n\nDěkuji."
+            },
+            {
+                "value": "evening",
+                "label": "Psaní a čtení",
+                "body": "Dobrý den,\n\nzaujal mě Kanso-Link pro psaní a čtení.\n\nCo bych chtěl(a) mít po ruce:\nKteré autorské či praktické doplňky by mě zajímaly:\n\nDěkuji."
+            },
+            {
+                "value": "other",
+                "label": "Vlastní nápad",
+                "body": "Dobrý den,\n\nmám vlastní nápad na Kanso-Link.\n\nMůj návrh:\n\nDěkuji."
+            }
+        ]
     },
     "gallery": {
       "title": "Prohlédněte si návrh",
@@ -157,6 +168,7 @@ export const studioCopy = {
       "next": "Další obrázek"
     },
     "imageAlts": {
+      "art": "Výtvarná studie tří hliníkových záslepek pro Kanso-Link s rytými motivy a reliéfem.",
       "workspace": "Návrh Kanso-Link s monitorem na dřevěné poličce a moduly v její přední části.",
       "modules": "Tři navržené moduly: tácek Tray, stojánek na telefon Stand a nabíjecí modul Power.",
       "change": "Ukázka vyjmutí čtvercového modulu z přední části poličky.",
@@ -167,23 +179,20 @@ export const studioCopy = {
   },
   "en": {
     "title": "Kanso-Link",
-    "metaTitle": "Kanso-Link — workspace concept | Kanso Way",
+    "metaTitle": "Kanso-Link — Art Collection and accessories | Kanso Way",
     "back": "Back to Kanso Way",
     "eyebrow": "KANSO WAY / STUDIO",
-    "lead": "A workspace system with interchangeable modules.",
-    "intro": "A wooden shelf with room for a keyboard, plus interchangeable parts for the things you keep nearby. The tray and phone stand are mechanical concepts; charging is a later engineering possibility.",
-    "moduleCta": "Explore the modules",
-    "useCta": "Examples in use",
-    "conceptNote": "Design visualisations. Construction, attachments and functions require prototype verification.",
+    "lead": "Art editions and interchangeable accessories for your desk.",
+    "intro": "We are considering a first Kanso-Link release with no power at all: a wooden desk shelf, interchangeable artist-designed inserts and useful everyday accessories. Charging and electronics can come later, if there is a good reason for them.",
+    "moduleCta": "Explore Art Collection",
+    "useCta": "See the accessories",
+    "conceptNote": "These are art and product design studies, not finished products or open preorders. The mechanical interface and finishes still need testing.",
     "home": {
-      "heading": "One system. Different ways to work.",
-      "intro": "A shelf and interchangeable modules for a phone, small items and work equipment. Explore the parts and proposed setups.",
-      "benefits": [
-        "Space to work",
-        "Small items within reach",
-        "Interchangeable parts"
-      ],
-      "cta": "Explore Kanso-Link"
+      "heading": "An Art Collection that lives on your desk.",
+      "intro": "The first Kanso-Link could be entirely unpowered: interchangeable art inserts and well-made desk accessories before any electronics.",
+      "benefits": ["Artist-designed inserts","Interchangeable accessories","No power needed at launch"],
+      "cta": "Explore art and accessories",
+      "previewTitle": "Kanso-Link workspace concept"
     },
     "scenes": {
       "eyebrow": "Proposed uses",
@@ -233,32 +242,32 @@ export const studioCopy = {
       ]
     },
     "modules": {
-      "eyebrow": "Individual parts",
-      "title": "Small items, a phone, charging.",
-      "intro": "The proposed inserts share a square format and positions along the front of the shelf.",
-      "items": [
-        {
-          "id": "tray",
-          "name": "Tray",
-          "title": "A place for small items.",
-          "body": "A shallow tray for earbuds, keys and other small items you want to keep within reach.",
-          "stage": "Module concept"
-        },
-        {
-          "id": "stand",
-          "name": "Stand",
-          "title": "Your phone within reach.",
-          "body": "A separate phone stand. Its proposed position can change with the desk layout.",
-          "stage": "Module concept"
-        },
-        {
-          "id": "power",
-          "name": "Power",
-          "title": "A flat charging insert.",
-          "body": "A proposed charging module; electronics and power supply remain in development.",
-          "stage": "Function to be verified"
-        }
-      ]
+        "eyebrow": "PROPOSED FIRST RELEASE / UNPOWERED",
+        "title": "Art first. Accessories alongside.",
+        "intro": "One interchangeable format for art covers and practical accessories. Here are three early studies; materials, fit and pricing are not yet final.",
+        "items": [
+            {
+                "id": "art",
+                "name": "Art Edition",
+                "title": "An expressive detail for the desk",
+                "body": "Engraved motifs, subtle reliefs and interchangeable covers. This is where we see the strongest opportunity for original design, artist collaborations and small curated drops.",
+                "stage": "Art study — not yet in production"
+            },
+            {
+                "id": "tray",
+                "name": "Tray",
+                "title": "A place for small essentials",
+                "body": "Keys, earbuds or the little things you want within reach. We want the tray to be easy to remove and exchange for another part.",
+                "stage": "Accessory concept"
+            },
+            {
+                "id": "stand",
+                "name": "Stand",
+                "title": "A stand for your phone",
+                "body": "A simple, stable phone holder you could move depending on your layout. Fit and rigidity still require a physical prototype.",
+                "stage": "Accessory concept"
+            }
+        ]
     },
     "exchange": {
       "eyebrow": "The exchange principle",
@@ -290,30 +299,44 @@ export const studioCopy = {
       ]
     },
     "feedback": {
-      "eyebrow": "Your desk",
-      "title": "Where would Kanso-Link fit?",
-      "body": "Choose a use and tell us what you need within reach.",
-      "label": "I am interested in",
-      "cta": "Write about the concept",
-      "note": "Opens your email app.",
-      "options": [
-        {
-          "label": "A monitor setup",
-          "body": "I am interested in Kanso-Link for working with a monitor and keyboard.\n\nI usually keep these items on my desk: \nWhat would help me most: "
-        },
-        {
-          "label": "A smaller laptop workspace",
-          "body": "I am interested in Kanso-Link for a smaller desk with a laptop.\n\nI usually keep these items on my desk: \nWhat would help me most: "
-        },
-        {
-          "label": "Writing and reading",
-          "body": "I am interested in Kanso-Link for writing, reading and working with paper.\n\nI usually keep these items on my desk: \nWhat would help me most: "
-        },
-        {
-          "label": "My own layout",
-          "body": "I am interested in Kanso-Link for a different workspace layout.\n\nI usually keep these items on my desk: \nWhat would help me most: "
-        }
-      ]
+        "eyebrow": "YOUR FIRST COLLECTION",
+        "title": "Which piece would you choose?",
+        "body": "Would you rather see artist-designed covers or practical accessories? Tell us what you would actually want at your desk.",
+        "label": "I'm interested in",
+        "cta": "Send us your thoughts",
+        "note": "Opens a draft email. This is not an order.",
+        "options": [
+            {
+                "value": "art",
+                "label": "Art Editions and original motifs",
+                "body": "Hello,\n\nI'm interested in the Art Editions for Kanso-Link.\n\nThe kind of artwork or finish I'd love to see:\nMy idea for an early edition:\n\nThank you."
+            },
+            {
+                "value": "accessory",
+                "label": "Everyday desk accessories",
+                "body": "Hello,\n\nI'm interested in unpowered Kanso-Link accessories.\n\nWhat I keep on my desk:\nA useful accessory would:\n\nThank you."
+            },
+            {
+                "value": "desk",
+                "label": "A monitor setup",
+                "body": "Hello,\n\nI'm interested in Kanso-Link for my monitor setup.\n\nI usually keep these items on my desk:\nWhat would help most:\n\nThank you."
+            },
+            {
+                "value": "compact",
+                "label": "A smaller laptop desk",
+                "body": "Hello,\n\nI'm interested in Kanso-Link for a compact laptop workspace.\n\nWhat I use:\nWhat I'd like to add:\n\nThank you."
+            },
+            {
+                "value": "evening",
+                "label": "Writing and reading",
+                "body": "Hello,\n\nI'm interested in Kanso-Link for writing and reading.\n\nWhat I'd like to keep within reach:\nWhat I'd like the collection to include:\n\nThank you."
+            },
+            {
+                "value": "other",
+                "label": "My own idea",
+                "body": "Hello,\n\nHere's an idea for Kanso-Link:\n\nThank you."
+            }
+        ]
     },
     "gallery": {
       "title": "Design gallery",
@@ -323,6 +346,7 @@ export const studioCopy = {
       "next": "Next image"
     },
     "imageAlts": {
+      "art": "Concept study of three aluminium artistic covers with engraved and relief patterns.",
       "workspace": "Kanso-Link with a monitor and modules at the front of the shelf.",
       "modules": "Three proposed modules: shallow Tray, Stand phone holder and flat Power insert.",
       "change": "A square module lifted from its recessed position at the front of the shelf.",
@@ -333,23 +357,20 @@ export const studioCopy = {
   },
   "de": {
     "title": "Kanso-Link",
-    "metaTitle": "Kanso-Link — Arbeitsplatzkonzept | Kanso Way",
+    "metaTitle": "Kanso-Link — Art Collection und Zubehör | Kanso Way",
     "back": "Zurück zu Kanso Way",
     "eyebrow": "KANSO WAY / STUDIO",
-    "lead": "Ein Arbeitsplatzsystem mit austauschbaren Modulen.",
-    "intro": "Eine Holzablage mit Platz für die Tastatur und austauschbaren Teilen für Dinge, die griffbereit bleiben sollen. Schale und Telefonständer sind mechanische Entwürfe; Ladefunktionen bleiben eine spätere Entwicklung.",
-    "moduleCta": "Module entdecken",
-    "useCta": "Anwendungsbeispiele",
-    "conceptNote": "Visualisierungen des Entwurfs. Konstruktion, Befestigung und Funktionen müssen am Prototyp geprüft werden.",
+    "lead": "Künstlerische Editionen und austauschbares Zubehör für den Schreibtisch.",
+    "intro": "Für die erste Version von Kanso-Link erwägen wir ein System ganz ohne Strom: eine Holzablage mit austauschbaren künstlerischen Einsätzen und praktischem Zubehör. Laden und andere elektronische Funktionen können später folgen.",
+    "moduleCta": "Art Collection entdecken",
+    "useCta": "Zubehör ansehen",
+    "conceptNote": "Dies sind künstlerische und technische Entwürfe, keine fertigen Produkte oder laufenden Vorbestellungen. Die Verbindung der Teile und ihre Oberflächen müssen noch geprüft werden.",
     "home": {
-      "heading": "Ein System. Verschiedene Arbeitsweisen.",
-      "intro": "Eine Ablage und austauschbare Module für Telefon, Kleinigkeiten und Arbeitsgeräte. Entdecken Sie die einzelnen Teile und mögliche Zusammenstellungen.",
-      "benefits": [
-        "Platz zum Arbeiten",
-        "Kleinigkeiten griffbereit",
-        "Austauschbare Elemente"
-      ],
-      "cta": "Kanso-Link entdecken"
+      "heading": "Eine Art Collection für den Schreibtisch.",
+      "intro": "Die erste Kanso-Link-Version könnte ohne Strom auskommen: austauschbare Kunst-Einsätze und funktionales Zubehör vor jeder Elektronik.",
+      "benefits": ["Künstlerische Einsätze","Austauschbares Zubehör","Ohne Strom in der ersten Version"],
+      "cta": "Kunst und Zubehör entdecken",
+      "previewTitle": "Kanso-Link Arbeitsplatzkonzept"
     },
     "scenes": {
       "eyebrow": "Mögliche Anwendungen",
@@ -399,32 +420,32 @@ export const studioCopy = {
       ]
     },
     "modules": {
-      "eyebrow": "Die einzelnen Teile",
-      "title": "Ablage, Telefon, Laden.",
-      "intro": "Die geplanten Einsätze haben ein einheitliches quadratisches Format und eigene Positionen im vorderen Bereich der Ablage.",
-      "items": [
-        {
-          "id": "tray",
-          "name": "Tray",
-          "title": "Platz für kleine Dinge.",
-          "body": "Eine flache Schale für In-Ear-Kopfhörer, Schlüssel und andere kleine Dinge, die Sie griffbereit haben möchten.",
-          "stage": "Modulentwurf"
-        },
-        {
-          "id": "stand",
-          "name": "Stand",
-          "title": "Das Telefon in Reichweite.",
-          "body": "Ein separater Telefonständer. Seine Position lässt sich im Entwurf an die Tischanordnung anpassen.",
-          "stage": "Modulentwurf"
-        },
-        {
-          "id": "power",
-          "name": "Power",
-          "title": "Ein flacher Ladeeinsatz.",
-          "body": "Ein geplantes Lademodul. Elektronik und Stromversorgung sind Gegenstand der weiteren Entwicklung.",
-          "stage": "Funktion noch zu prüfen"
-        }
-      ]
+        "eyebrow": "GEPLANTE ERSTE VERSION / OHNE STROM",
+        "title": "Zuerst Kunst und Zubehör.",
+        "intro": "Ein austauschbares Format für künstlerische Abdeckungen und praktisches Zubehör. Drei erste Studien; Ausführung, Passung und Preise sind noch offen.",
+        "items": [
+            {
+                "id": "art",
+                "name": "Art Edition",
+                "title": "Künstlerische Details für den Tisch",
+                "body": "Gravuren, feine Reliefs und austauschbare Abdeckungen. Hier sehen wir besonders viel Raum für eigene Gestaltung, Kooperationen mit Künstlern und kleine thematische Drops.",
+                "stage": "Künstlerische Studie — noch nicht in Produktion"
+            },
+            {
+                "id": "tray",
+                "name": "Tray",
+                "title": "Ablage für Kleinigkeiten",
+                "body": "Schlüssel, Ohrhörer und kleine Gegenstände haben ihren Platz. Die Schale soll sich einfach herausnehmen und austauschen lassen.",
+                "stage": "Entwurf eines Zubehörteils"
+            },
+            {
+                "id": "stand",
+                "name": "Stand",
+                "title": "Ständer für das Telefon",
+                "body": "Ein schlichter Telefonständer, der sich an unterschiedliche Arbeitsplätze anpassen lässt. Stabilität und Passung müssen wir am Prototyp prüfen.",
+                "stage": "Entwurf eines Zubehörteils"
+            }
+        ]
     },
     "exchange": {
       "eyebrow": "Das Austauschprinzip",
@@ -456,30 +477,44 @@ export const studioCopy = {
       ]
     },
     "feedback": {
-      "eyebrow": "Ihr Schreibtisch",
-      "title": "Wo wäre Kanso-Link für Sie sinnvoll?",
-      "body": "Wählen Sie eine Verwendung und schreiben Sie, was griffbereit sein soll.",
-      "label": "Mich interessiert",
-      "cta": "Zum Entwurf schreiben",
-      "note": "Öffnet Ihre E-Mail-App.",
-      "options": [
-        {
-          "label": "Ein Arbeitsplatz mit Monitor",
-          "body": "Mich interessiert Kanso-Link für die Arbeit mit Monitor und Tastatur.\n\nAuf meinem Schreibtisch nutze ich normalerweise: \nAm meisten helfen würde mir: "
-        },
-        {
-          "label": "Ein kleinerer Platz mit Laptop",
-          "body": "Mich interessiert Kanso-Link für einen kleineren Schreibtisch mit Laptop.\n\nAuf meinem Schreibtisch nutze ich normalerweise: \nAm meisten helfen würde mir: "
-        },
-        {
-          "label": "Schreiben und Lesen",
-          "body": "Ich interessiere mich für Kanso-Link zum Schreiben, Lesen und Arbeiten mit Papier.\n\nAuf meinem Schreibtisch nutze ich normalerweise: \nAm meisten helfen würde mir: "
-        },
-        {
-          "label": "Meine eigene Anordnung",
-          "body": "Mich interessiert Kanso-Link für eine andere Arbeitsplatzanordnung.\n\nAuf meinem Schreibtisch nutze ich normalerweise: \nAm meisten helfen würde mir: "
-        }
-      ]
+        "eyebrow": "IHRE MEINUNG ZUR ERSTEN KOLLEKTION",
+        "title": "Was würden Sie für Ihren Tisch wählen?",
+        "body": "Interessieren Sie sich mehr für künstlerische Editionen oder für praktisches Zubehör? Schreiben Sie uns, was Sie tatsächlich verwenden würden.",
+        "label": "Mich interessiert",
+        "cta": "Schreiben Sie uns",
+        "note": "Öffnet einen E-Mail-Entwurf. Dies ist keine Bestellung.",
+        "options": [
+            {
+                "value": "art",
+                "label": "Art Editions und künstlerische Motive",
+                "body": "Guten Tag,\n\nich interessiere mich für die Art Editions von Kanso-Link.\n\nDiese Motive oder Oberflächen gefallen mir:\nMeine Idee für eine erste Edition:\n\nVielen Dank."
+            },
+            {
+                "value": "accessory",
+                "label": "Praktisches Zubehör",
+                "body": "Guten Tag,\n\nich interessiere mich für Kanso-Link-Zubehör ohne Elektronik.\n\nDiese Dinge habe ich auf meinem Schreibtisch:\nEin nützliches Zubehörteil sollte:\n\nVielen Dank."
+            },
+            {
+                "value": "desk",
+                "label": "Arbeitsplatz mit Monitor",
+                "body": "Guten Tag,\n\nich interessiere mich für Kanso-Link an meinem Monitorarbeitsplatz.\n\nDas habe ich üblicherweise auf dem Tisch:\nAm meisten helfen würde mir:\n\nVielen Dank."
+            },
+            {
+                "value": "compact",
+                "label": "Kleiner Platz mit Laptop",
+                "body": "Guten Tag,\n\nich interessiere mich für Kanso-Link an einem kleinen Schreibtisch.\n\nDas nutze ich:\nDieses Zubehör würde mir helfen:\n\nVielen Dank."
+            },
+            {
+                "value": "evening",
+                "label": "Schreiben und Lesen",
+                "body": "Guten Tag,\n\nich interessiere mich für Kanso-Link zum Schreiben und Lesen.\n\nDas möchte ich griffbereit haben:\nDiese Module würden mich interessieren:\n\nVielen Dank."
+            },
+            {
+                "value": "other",
+                "label": "Eigene Idee",
+                "body": "Guten Tag,\n\nmeine Idee für Kanso-Link:\n\nVielen Dank."
+            }
+        ]
     },
     "gallery": {
       "title": "Entwurfsgalerie",
@@ -489,6 +524,7 @@ export const studioCopy = {
       "next": "Nächstes Bild"
     },
     "imageAlts": {
+      "art": "Designstudie dreier Aluminiumabdeckungen mit Gravuren und Reliefstrukturen.",
       "workspace": "Kanso-Link am Arbeitsplatz mit Monitor und Modulen im vorderen Bereich der Ablage.",
       "modules": "Drei Modulentwürfe: die flache Schale Tray, der Telefonständer Stand und der flache Einsatz Power.",
       "change": "Ein quadratisches Modul wird aus seiner versenkten Position im vorderen Bereich der Ablage herausgenommen.",
