@@ -45,7 +45,9 @@ document.querySelectorAll('[data-tabs]').forEach(group=>{
     panels.forEach(panel=>{panel.hidden=panel.id!==button.getAttribute('aria-controls')});
     if(focus)button.focus({preventScroll:true});
     if(updateUrl&&button.dataset.hash)history.replaceState(null,'','#'+encodeURIComponent(button.dataset.hash));
-    syncStudioFromTab(button);
+    // Preserve the Art Collection as the default inquiry. Only a deliberate
+    // scene selection (or a scene deep link) changes the interest topic.
+    if(updateUrl || (button.dataset.hash && location.hash.slice(1) === button.dataset.hash)) syncStudioFromTab(button);
   };
   buttons.forEach((button,index)=>{
     button.addEventListener('click',()=>activate(button,false,true));
