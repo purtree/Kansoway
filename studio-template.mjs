@@ -24,7 +24,7 @@ export function studioPage({l,esc,image,homeHref,journalHref}){
       <div class="kl-hero-actions"><a class="button" href="#art-editions">${esc(c.heroPrimary)}</a><a class="text-link" href="#modules">${esc(c.heroSecondary)}</a></div>
       <p class="kl-hero-status">${esc(c.eyebrowFooter)}</p>
     </div>
-    ${visual('kl-scene','kanso-system-gallery.svg',c.heroAlt,c.heroCaption,'kl-hero-visual',true)}
+    ${visual('kl-scene','kanso-link-gallery-concept.webp',c.heroAlt,c.heroCaption,'kl-hero-visual',true)}
   </div>
   <div class="kl-three-facts">${c.introTriplet.map(([no,title,text])=>`<div class="kl-fact"><span>${esc(no)}</span><div><h3>${esc(title)}</h3><p>${esc(text)}</p></div></div>`).join('')}</div>
 </section>
@@ -34,7 +34,7 @@ export function studioPage({l,esc,image,homeHref,journalHref}){
   <div class="kl-art-editions">${c.art.editions.map(([name,desc],i)=>`<div><span class="kl-number">0${i+1}</span><div><h3>${esc(name)}</h3><p>${esc(desc)}</p></div></div>`).join('')}</div>
   <p class="kl-art-note">${esc(c.art.smallPrint)}</p>
   <a href="#modules" class="text-link light">${esc(c.heroSecondary)}</a></div>
-  ${visual('kl-art','kanso-art-inserts-study.svg',c.art.alt,c.art.caption,'kl-art-image')}
+  ${visual('kl-art-collection','kanso-art-inserts-study.svg',c.art.alt,c.art.caption,'kl-art-image')}
 </div></section>
 
 <section class="kl-interface frame" id="interface" aria-labelledby="kl-interface-title">

@@ -73,7 +73,7 @@ for f in dist.rglob('*.html'):
         assert page.has_lightbox, f'{f}: gallery has no dialog'
         required={'data-lightbox-image','data-lightbox-caption','data-lightbox-count','data-lightbox-prev','data-lightbox-next','data-lightbox-close'}
         assert required<=page.gallery_parts, (f,'Missing gallery parts',required-page.gallery_parts)
-assert len(pages)==18, f'Unexpected HTML pages: {len(pages)}'
+assert len(pages)==39, f'Unexpected HTML pages: {len(pages)}'
 count=0
 for f,page in pages.items():
     for link in page.links:
@@ -103,7 +103,7 @@ if public_site:
     assert sitemap.tag == '{'+ns['s']+'}urlset', 'Invalid sitemap root'
     entries = sitemap.findall('s:url',ns)
     urls = [entry.findtext('s:loc',default='',namespaces=ns) for entry in entries]
-    assert len(urls) == 18 and set(urls) == {canonical_url(f) for f in pages}, 'Sitemap must contain exactly the 18 canonical URLs'
+    assert len(urls) == len(pages) and set(urls) == {canonical_url(f) for f in pages}, 'Sitemap must contain every canonical URL exactly once'
     for entry,url in zip(entries,urls):
         alternates = entry.findall('x:link',ns)
         assert len(alternates) == 4 and all(item.get('rel')=='alternate' for item in alternates), f'{url}: missing sitemap alternates'
@@ -115,5 +115,5 @@ else:
     assert robot_lines == ['User-agent: *','Disallow: /'], 'Private robots.txt must disallow crawling'
     assert not (dist/'sitemap.xml').exists(), 'Private output must not retain the public sitemap'
 print(f'PASS ({"public" if public_site else "private"}): {len(pages)} HTML pages; {count} internal links/assets; heading, language, image, SVG and ARIA references valid.')
-if public_site: print('Public canonical, Open Graph, language alternates, robots.txt and all 18 sitemap entries are valid.')
+if public_site: print(f'Public canonical, Open Graph, language alternates, robots.txt and all {len(pages)} sitemap entries are valid.')
 print(f'Static output: {sum(p.stat().st_size for p in dist.rglob("*") if p.is_file()):,} bytes.')

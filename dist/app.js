@@ -170,3 +170,40 @@ if(interestTopic&&interestLink){
   interestTopic.addEventListener('change',syncInterest);
   syncInterest();
 }
+
+// The Journal remains readable without JavaScript; filtering is an enhancement.
+const journalDirectory=document.querySelector('[data-journal-directory]');
+if(journalDirectory){
+  const cards=[...journalDirectory.querySelectorAll('[data-journal-card]')];
+  const filters=[...journalDirectory.querySelectorAll('[data-journal-filter]')];
+  const query=journalDirectory.querySelector('[data-journal-query]');
+  const count=journalDirectory.querySelector('[data-journal-count]');
+  const empty=journalDirectory.querySelector('[data-journal-empty]');
+  const reset=journalDirectory.querySelector('[data-journal-reset]');
+  const normalise=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase().trim();
+  const params=new URLSearchParams(location.search);
+  let category=filters.some(b=>b.dataset.journalFilter===params.get('tema'))?params.get('tema'):'all';
+  if(query)query.value=params.get('q')||'';
+  const update=(writeUrl=false)=>{
+    const needle=normalise(query?.value||'');
+    let visible=0;
+    for(const card of cards){
+      const matches=(category==='all'||card.dataset.category===category)&&normalise(card.dataset.search||'').includes(needle);
+      card.hidden=!matches;if(matches)visible++;
+    }
+    filters.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.journalFilter===category)));
+    if(count)count.textContent=count.dataset.countWord+': '+visible;
+    if(empty)empty.hidden=visible!==0;
+    if(reset)reset.hidden=category==='all'&&!needle;
+    if(writeUrl){
+      const url=new URL(location.href);
+      if(category==='all')url.searchParams.delete('tema');else url.searchParams.set('tema',category);
+      if(query?.value.trim())url.searchParams.set('q',query.value.trim());else url.searchParams.delete('q');
+      history.replaceState(null,'',url);
+    }
+  };
+  filters.forEach(button=>button.addEventListener('click',()=>{category=button.dataset.journalFilter;update(true)}));
+  query?.addEventListener('input',()=>update(true));
+  reset?.addEventListener('click',()=>{category='all';if(query)query.value='';update(true);query?.focus()});
+  update();
+}

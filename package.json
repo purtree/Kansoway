@@ -1,10 +1,10 @@
 {
   "name": "kanso-way",
-  "version": "6.0.0",
+  "version": "7.0.0",
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=22"
+    "node": "24.x"
   },
   "scripts": {
     "build": "PUBLIC_SITE=1 SITE_ORIGIN=https://www.kansoway.com node build.mjs && node smoke.mjs",

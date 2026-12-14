@@ -1,17 +1,15 @@
 import assert from 'node:assert/strict';
 import {readFileSync,readdirSync,existsSync} from 'node:fs';
 import path from 'node:path';
+import {articles} from './journal-data.mjs';
+import {editorialUI} from './editorial-ui.mjs';
 function run(){
-  const locales={
-    cs:['index.html','drop-001.html','kanso-link.html','rucnik.html','detail.html','modularita.html'],
-    en:['en/index.html','en/drop-001.html','en/kanso-link.html','en/towel.html','en/meaningful-details.html','en/modularity.html'],
-    de:['de/index.html','de/drop-001.html','de/kanso-link.html','de/handtuch.html','de/details.html','de/modularitaet.html']
-  };
+  const locales=Object.fromEntries(['cs','en','de'].map(l=>[l,['index','drop-001','kanso-link',editorialUI[l].aboutSlug,editorialUI[l].journalSlug,...articles[l].map(a=>a.slug)].map(slug=>(l==='cs'?'':l+'/')+slug+'.html')]));
   const expected=Object.values(locales).flat();
   const actual=[];
   const walk=(dir)=>{for(const entry of readdirSync(dir,{withFileTypes:true})){const p=path.join(dir,entry.name);if(entry.isDirectory())walk(p);else if(entry.name.endsWith(".html"))actual.push(path.relative("dist",p).split(path.sep).join("/"));}};
   walk("dist");
-  assert.deepEqual(actual.sort(),expected.slice().sort(),"Expected exactly 18 generated HTML pages.");
+  assert.deepEqual(actual.sort(),expected.slice().sort(),"Expected exactly 39 generated HTML pages.");
   let linkCount=0;
   let referenceCount=0;
   const pages={};
@@ -42,6 +40,16 @@ function run(){
         linkCount++;
       }
       for(const x of html.matchAll(/<img\b[^>]*>/g))assert(/\balt="[^"]*"/.test(x[0]),`Image missing alt on ${file}`);
+      const gallery=new Map();
+      for(const tag of html.matchAll(/<button\b[^>]*data-lightbox-open[^>]*>/g)){
+        const id=tag[0].match(/data-gallery-id="([^"]+)"/)?.[1];
+        const source=tag[0].match(/data-gallery-src="([^"]+)"/)?.[1];
+        assert(id&&source,`Missing gallery metadata in ${file}`);
+        assert(!gallery.has(id)||gallery.get(id)===source,`Gallery ID opens two images in ${file}: ${id}`);
+        gallery.set(id,source);
+      }
+      for(const json of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g))JSON.parse(json[1]);
+      assert(!html.includes('>undefined<')&&!html.includes('[object Object]'),`Unrendered content in ${file}`);
       pages[file]=html;
     }
   }
@@ -53,8 +61,21 @@ function run(){
     assert.deepEqual(tabs,["art","gallery","tray","stand","pen","blank"],`Six-module order mismatch ${file}`);
     for(const tab of tabs)assert(html.includes(`id="module-panel-${tab}"`),`Panel missing for ${tab}`);
     assert(html.includes('data-studio-topic')&&html.includes('data-studio-link'),`Studio contact action missing: ${file}`);
-    assert(!/bez elektr[in]iny|bez napájení|bez proudu|unpowered|no power needed|ohne strom/i.test(html),`Technical-deficit framing in ${file}`);
+    assert(!/bez elektřiny|bez napájení|bez proudu|unpowered|no power needed|ohne strom/i.test(html),`Technical-deficit framing in ${file}`);
     assert(html.includes('kanso-module-art.svg')&&html.includes('kanso-interface-study.svg'),`Studio visuals missing ${file}`);
+  }
+  for(const lang of Object.keys(locales)){
+    const prefix=lang==='cs'?'':lang+'/';
+    const index=pages[prefix+editorialUI[lang].journalSlug+'.html'];
+    assert(index.includes('data-journal-query')&&index.includes('data-journal-empty'),`Journal controls missing: ${lang}`);
+    assert.equal([...index.matchAll(/data-journal-card/g)].length,8,`Journal must contain all 8 articles: ${lang}`);
+    const about=pages[prefix+editorialUI[lang].aboutSlug+'.html'];
+    assert(about.includes('id="mission-title"')&&about.includes('id="motto"')&&about.includes('id="selection"'),`Brand story incomplete: ${lang}`);
+    for(const a of articles[lang]){
+      assert(a.sections.length>=4&&a.sections.every(s=>s.title&&s.paragraphs?.length),`Incomplete article ${lang}/${a.id}`);
+      if(['kanso','slow','attention','less','art'].includes(a.id))assert(a.wordCount>450,`Lifestyle article is too thin: ${lang}/${a.id}`);
+      for(const id of a.related||[])assert(articles[lang].some(b=>b.id===id),`Missing related article ${lang}/${a.id} -> ${id}`);
+    }
   }
   for(const file of ["dist/assets/kanso-system-gallery.svg","dist/assets/kanso-interface-study.svg","dist/assets/kanso-art-inserts-study.svg","dist/assets/kanso-module-art.svg","dist/assets/kanso-module-gallery.svg","dist/assets/kanso-module-tray.svg","dist/assets/kanso-module-stand.svg","dist/assets/kanso-module-pen.svg","dist/assets/kanso-module-blank.svg"]){
     const svg=readFileSync(file,"utf-8");

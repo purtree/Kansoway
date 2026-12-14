@@ -109,15 +109,15 @@ export const editions = {
         "id": "guangdong",
         "name": "Guangdong",
         "country": "Čína",
-        "title": "Vybavení na pracovní stůl",
-        "text": "Později chceme přidat i lampičky a nabíjecí doplňky. Bude nás zajímat, jak se ovládají a kam schovat kabely. Vlastní sestavu Kanso-Link mezitím navrhujeme ve Studiu.",
+        "title": "Materiály a doplňky na stůl",
+        "text": "Pro další výběr zvažujeme kovové tácky, stojánky a malé organizéry. U vzorků chceme porovnat povrch, hrany a čištění. Vlastní modulární systém Kanso-Link vzniká ve Studiu.",
         "items": [
-          "Stolní lampičky",
-          "Nabíjecí doplňky",
-          "Doplňky na stůl"
+          "Odkládací tácky",
+          "Stojánky",
+          "Malé organizéry"
         ],
-        "image": "kanso-link-modules.webp",
-        "alt": "Návrhy tří modulů: tácek Tray, stojánek na telefon Stand a nabíjecí modul Power.",
+        "image": "focus-set-study.webp",
+        "alt": "Zápisník, pero a tmavý odkládací tácek na jasanové desce.",
         "link": "#studio",
         "linkLabel": "Podívat se na Kanso-Link",
         "topic": "Vybavení na stůl"
@@ -411,18 +411,18 @@ export const editions = {
         "id": "guangdong",
         "name": "Guangdong",
         "country": "China",
-        "title": "Technology for the workspace",
-        "text": "A later direction for selected functional desk accessories. Ease of use and a clear purpose matter to us. Our own Kanso-Link concept is being developed separately in the Studio.",
+        "title": "Materials and desk accessories",
+        "text": "For a future selection, we are considering metal trays, stands and small organisers. We want to compare finishes, edges and cleaning on samples. Our own Kanso-Link modular system is being developed in the Studio.",
         "items": [
-          "Desk lighting",
-          "Charging elements",
-          "Workspace accessories"
+          "Small trays",
+          "Stands",
+          "Desk organisers"
         ],
-        "image": "kanso-link-modules.webp",
-        "alt": "Three proposed modules: shallow Tray, Stand phone holder and flat Power insert.",
+        "image": "focus-set-study.webp",
+        "alt": "A notebook, pen and small dark tray on an ash surface.",
         "link": "#studio",
         "linkLabel": "Inside the Studio",
-        "topic": "Desk technology"
+        "topic": "Desk accessories"
       },
       {
         "id": "visayas",
@@ -713,18 +713,18 @@ export const editions = {
         "id": "guangdong",
         "name": "Guangdong",
         "country": "China",
-        "title": "Technik für den Arbeitsplatz",
-        "text": "Eine spätere Richtung für ausgewählte funktionale Schreibtischaccessoires. Uns interessieren einfache Bedienung und ein klarer Nutzen. Unser eigenes Konzept Kanso-Link entwickeln wir separat im Studio.",
+        "title": "Materialien und Schreibtischzubehör",
+        "text": "Für eine spätere Auswahl interessieren uns Metallablagen, Ständer und kleine Organizer. An Mustern möchten wir Oberflächen, Kanten und Pflege beurteilen. Unser eigenes modulares System Kanso-Link entsteht im Studio.",
         "items": [
-          "Schreibtischbeleuchtung",
-          "Ladeelemente",
-          "Arbeitsplatzaccessoires"
+          "Kleine Ablagen",
+          "Ständer",
+          "Schreibtisch-Organizer"
         ],
-        "image": "kanso-link-modules.webp",
-        "alt": "Drei Modulentwürfe: die flache Schale Tray, der Telefonständer Stand und der flache Einsatz Power.",
+        "image": "focus-set-study.webp",
+        "alt": "Ein Notizbuch, ein Stift und eine kleine dunkle Ablage auf Eschenholz.",
         "link": "#studio",
         "linkLabel": "Einblick ins Studio",
-        "topic": "Technik"
+        "topic": "Schreibtischzubehör"
       },
       {
         "id": "visayas",

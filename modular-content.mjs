@@ -1,16 +1,16 @@
 export const modularContent = {
   "cs": {
     "metaTitle": "Kanso-Link — modulární Art Collection a doplňky | Kanso Way",
-    "metaDescription": "Kanso-Link je připravovaný modulární systém pro pracovní stůl. Vyměnitelné autorské záslepky, malé edice a praktické doplňky se společným základem.",
+    "metaDescription": "Kanso-Link je připravovaný modulární systém pro pracovní stůl. Autorské desky Art Plate, malé edice a praktické doplňky sdílejí jeden základ.",
     "breadcrumb": "Zpět na Kanso Way",
     "kicker": "KANSO WAY / STUDIO / ART & OBJECTS",
     "title": "Kanso-Link",
     "heroTitle": "Malá galerie na pracovním stole.",
-    "heroText": "Jeden dřevěný základ. Výměnné moduly pro umění i věci, které chcete mít po ruce. Měňte motivy, uspořádání i jednotlivé doplňky — samotný základ zůstává.",
+    "heroText": "Dřevěný základ pro autorské motivy a věci, které chcete mít po ruce. Jednotlivé moduly můžete měnit a přesouvat podle toho, jak svůj stůl používáte.",
     "heroPrimary": "Objevit Art Collection",
     "heroSecondary": "Prohlédnout moduly",
-    "heroCaption": "Studie sestavy Kanso-Link. Návrh systému a jeho uchycení se ještě může změnit.",
-    "heroAlt": "Koncept dřevěné poličky s pěti shodnými zásuvnými moduly, autorskou deskou, táckem, stojánkem a držákem pera.",
+    "heroCaption": "Návrhová vizualizace sestavy Kanso-Link.",
+    "heroAlt": "Návrh jasanové základny se šesti čtvercovými moduly: Art Plate, Gallery Dock, Tray, Stand, Pen Cradle a The Blank.",
     "eyebrowFooter": "STUDIO / KONCEPT VE VÝVOJI",
     "introTriplet": [
       [
@@ -32,8 +32,8 @@ export const modularContent = {
     "art": {
       "kicker": "ART COLLECTION / KANSO-LINK",
       "title": "Umění, které má své místo.",
-      "desc": "Vyměnitelná autorská deska může být jednou gravírovaná, podruhé frézovaná do reliéfu. Všechny návrhy patří do stejného modulárního formátu. Nejde o dekoraci nalepenou na hotový výrobek — výtvarný prvek je součástí systému.",
-      "caption": "Tři materiálové studie Art Plate. Návrhy nejsou fotografiemi hotových výrobků.",
+      "desc": "Gravírovaný motiv, frézovaný reliéf nebo jiný povrch. Každou Art Plate navrhujeme jako samostatný výměnný modul. Umění má v sestavě vlastní místo, stejně jako tácek nebo stojánek.",
+      "caption": "Materiálové studie tří návrhů Art Plate.",
       "alt": "Tři černé hliníkové artové moduly: jemná zlatavá rytina, soustředné křivky a vlnitý reliéf.",
       "editions": [
         [
@@ -59,7 +59,7 @@ export const modularContent = {
       "visualCaption": "Princip výměny modulu. Technická konstrukce je zatím ve vývoji.",
       "traits": [
         [
-          "Stejná stopa",
+          "Společný formát",
           "U všech modulů počítáme se společným rozhraním."
         ],
         [
@@ -67,7 +67,7 @@ export const modularContent = {
           "Kombinace může být výtvarná, praktická nebo obojí."
         ],
         [
-          "Bez chaosu",
+          "Souvislá plocha",
           "Když některý modul nechcete, místo něj vložíte hladkou záslepku."
         ]
       ]
@@ -75,9 +75,9 @@ export const modularContent = {
     "modules": {
       "kicker": "MODULÁRNÍ KOLEKCE / PRVNÍ NÁVRHY",
       "title": "Šest dílů. Jeden systém.",
-      "desc": "Začínáme několika tvary, které se dají používat i kombinovat. Výtvarná část je stejně důležitá jako praktické doplňky.",
+      "desc": "Autorská deska, výstavní modul a čtyři praktické díly. Vyberete si, co má být v sestavě vidět a co chcete mít po ruce.",
       "tabLabel": "Vyberte modul",
-      "status": "KONCEPT / NÁVRH K OVĚŘENÍ",
+      "status": "NÁVRH VE VÝVOJI",
       "zoom": "Zvětšit studii",
       "tabs": [
         {
@@ -99,11 +99,11 @@ export const modularContent = {
           "name": "Gallery Dock",
           "tag": "Art",
           "title": "Umění, které je vidět.",
-          "text": "Modul, který vystaví výměnnou autorskou desku ve zvýšené poloze. Jeho základna patří do stejného slotu jako ostatní díly. Úhel a stabilitu ještě potřebujeme prověřit.",
+          "text": "Modul pro vystavení vybrané Art Plate v mírném náklonu. Má vlastní základnu pro stejnou pozici v poličce jako ostatní díly.",
           "parts": [
             "Výstavní modul",
-            "Stejný uchycovací formát",
-            "Pro vybrané Art Plates"
+            "Společný čtvercový formát",
+            "Pro vybrané autorské desky"
           ],
           "img": "kanso-module-gallery.svg",
           "alt": "Čtvercový kovový modul s nakloněnou autorskou deskou vystavenou na stojánku."
@@ -131,7 +131,7 @@ export const modularContent = {
           "parts": [
             "Stojánek na telefon",
             "Výměnná pozice",
-            "Mechanická stabilita k ověření"
+            "Společná základna"
           ],
           "img": "kanso-module-stand.svg",
           "alt": "Čtvercový modul s nakloněným tmavým stojánkem na telefon."
@@ -140,8 +140,8 @@ export const modularContent = {
           "id": "pen",
           "name": "Pen Cradle",
           "tag": "Objects",
-          "title": "Jedno pero. Jedno místo.",
-          "text": "Nízká opora pro oblíbené pero. Nic navíc, jen vyhrazené místo přímo v modulu, který zapadne do poličky.",
+          "title": "Místo pro oblíbené pero.",
+          "text": "Pro pero, po kterém saháte každý den. Nízká opora s drážkou patří do stejného modulárního formátu jako ostatní díly.",
           "parts": [
             "Jemně tvarovaná drážka",
             "Pro jedno pero",
@@ -154,7 +154,7 @@ export const modularContent = {
           "id": "blank",
           "name": "The Blank",
           "tag": "Base",
-          "title": "Prázdné místo má taky svůj tvar.",
+          "title": "Hladký díl pro volné místo.",
           "text": "Hladká záslepka zakryje nevyužitý slot a sjednotí celou plochu. Má stejný formát jako ostatní moduly a lze ji kdykoli vyměnit.",
           "parts": [
             "Uzavřený slot",
@@ -197,8 +197,8 @@ export const modularContent = {
     },
     "editions": {
       "kicker": "ART EDITIONS / DROPY",
-      "title": "Některé motivy stojí za vlastní edici.",
-      "desc": "Uvažujeme o malých autorských sériích, které se mohou lišit rytinou, reliéfem nebo použitým materiálem. Každý kus by měl mít jasně uvedeného autora, provedení a péči. Nejde nám o další logo, ale o poctivě navržený předmět.",
+      "title": "Autorské motivy v malých edicích.",
+      "desc": "Připravujeme podobu malých autorských sérií s různými rytinami, reliéfy a materiály. U každé edice chceme představit autora, provedení a způsob péče.",
       "tiles": [
         [
           "Edice",
@@ -217,8 +217,8 @@ export const modularContent = {
     },
     "interest": {
       "kicker": "ZÁJEM O PRVNÍ EDICE",
-      "title": "Který modul by měl vzniknout první?",
-      "desc": "Napište nám, který nápad vás zaujal. Zpětná vazba nám pomůže rozhodnout, co převést z návrhu do prototypu.",
+      "title": "Co byste si dali na svůj stůl?",
+      "desc": "Napište nám, který modul nebo motiv vás zaujal a jak byste ho používali. Pomůže nám to při přípravě prvních prototypů.",
       "label": "Co vás zajímá?",
       "button": "Napsat nám",
       "note": "Otevře se e-mailová aplikace s návrhem zprávy. Nejde o objednávku.",
@@ -264,8 +264,8 @@ export const modularContent = {
     "heroText": "One wooden base. Interchangeable modules for art and everyday essentials. Change the artwork, rearrange the accessories and keep the base.",
     "heroPrimary": "Explore Art Collection",
     "heroSecondary": "Browse the modules",
-    "heroCaption": "Kanso-Link composition study. Product form and attachment are subject to prototyping.",
-    "heroAlt": "Concept of a wooden desk shelf with five matching modules: art plate, tray, phone stand and pen cradle.",
+    "heroCaption": "Design visualisation of a Kanso-Link composition.",
+    "heroAlt": "Concept of an ash base with six square modules: Art Plate, Gallery Dock, Tray, Stand, Pen Cradle and The Blank.",
     "eyebrowFooter": "STUDIO / CONCEPT IN DEVELOPMENT",
     "introTriplet": [
       [
@@ -287,8 +287,8 @@ export const modularContent = {
     "art": {
       "kicker": "ART COLLECTION / KANSO-LINK",
       "title": "Art with a place of its own.",
-      "desc": "One interchangeable art plate might feature engraving; another, a sculpted relief. Every edition is designed for the same modular format. Artwork isn't an afterthought — it is part of the system.",
-      "caption": "Three material studies for Art Plate. These are concepts, not photographs of final products.",
+      "desc": "An engraved motif, a sculpted relief or a distinctive finish. Each Art Plate is designed as a separate interchangeable module. Artwork has its own place in the composition, alongside trays and stands.",
+      "caption": "Material studies for three Art Plate concepts.",
       "alt": "Three square black aluminium art modules featuring a brass-toned line, concentric relief and sculpted waves.",
       "editions": [
         [
@@ -332,7 +332,7 @@ export const modularContent = {
       "title": "Six pieces. One system.",
       "desc": "A small set of interchangeable objects to use and arrange. Original artwork matters as much as function.",
       "tabLabel": "Choose a module",
-      "status": "CONCEPT / SUBJECT TO PROTOTYPING",
+      "status": "DESIGN IN DEVELOPMENT",
       "zoom": "Enlarge study",
       "tabs": [
         {
@@ -354,7 +354,7 @@ export const modularContent = {
           "name": "Gallery Dock",
           "tag": "Art",
           "title": "Give artwork its own view.",
-          "text": "A module designed to display an art plate at an angle. Its base fits the same shelf opening as the other modules. Angle and stability still need testing.",
+          "text": "A module designed to display selected Art Plates at a gentle angle. Its own base uses the same shelf position as the other modules.",
           "parts": [
             "Display module",
             "Shared mounting format",
@@ -386,7 +386,7 @@ export const modularContent = {
           "parts": [
             "Phone stand",
             "Interchangeable position",
-            "Stability to be tested"
+            "Shared module base"
           ],
           "img": "kanso-module-stand.svg",
           "alt": "Square modular base holding a tilted black phone stand."
@@ -519,8 +519,8 @@ export const modularContent = {
     "heroText": "Eine Holzbasis. Austauschbare Module für Kunst und die Dinge, die griffbereit sein sollen. Wechseln Sie Motive und Zubehör, während die Basis bleibt.",
     "heroPrimary": "Art Collection entdecken",
     "heroSecondary": "Module ansehen",
-    "heroCaption": "Konzeptstudie einer Kanso-Link-Zusammenstellung. Form und Befestigung werden noch erprobt.",
-    "heroAlt": "Entwurf einer Holzablage mit fünf austauschbaren Modulen für Kunst und Zubehör.",
+    "heroCaption": "Entwurfsvisualisierung einer Kanso-Link-Zusammenstellung.",
+    "heroAlt": "Entwurf einer Eschenholzbasis mit sechs quadratischen Modulen: Art Plate, Gallery Dock, Tray, Stand, Pen Cradle und The Blank.",
     "eyebrowFooter": "STUDIO / KONZEPT IN ENTWICKLUNG",
     "introTriplet": [
       [
@@ -542,8 +542,8 @@ export const modularContent = {
     "art": {
       "kicker": "ART COLLECTION / KANSO-LINK",
       "title": "Kunst, die ihren Platz hat.",
-      "desc": "Ein austauschbares Kunstmodul kann graviert sein, das nächste ein Relief tragen. Alle Entwürfe folgen demselben modularen Format. Das künstlerische Element gehört zum System, nicht bloß zur Dekoration.",
-      "caption": "Drei Materialstudien für Art Plate. Keine Fotografien fertiger Produkte.",
+      "desc": "Ein graviertes Motiv, ein gefrästes Relief oder eine besondere Oberfläche. Jede Art Plate wird als eigenes austauschbares Modul entworfen. Kunst hat in der Zusammenstellung ihren Platz, ebenso wie Ablagen und Ständer.",
+      "caption": "Materialstudien für drei Art-Plate-Entwürfe.",
       "alt": "Drei schwarze quadratische Aluminium-Kunstmodule mit messingfarbener Linie, konzentrischen Reliefs und Wellen.",
       "editions": [
         [
@@ -587,7 +587,7 @@ export const modularContent = {
       "title": "Sechs Teile. Ein System.",
       "desc": "Wenige austauschbare Objekte, die sich gemeinsam verwenden lassen. Kunst ist hier ebenso wichtig wie Funktion.",
       "tabLabel": "Modul auswählen",
-      "status": "KONZEPT / PROTOTYPENTESTS AUSSTEHEND",
+      "status": "ENTWURF IN ENTWICKLUNG",
       "zoom": "Studie vergrößern",
       "tabs": [
         {
@@ -609,7 +609,7 @@ export const modularContent = {
           "name": "Gallery Dock",
           "tag": "Art",
           "title": "Kunst, die im Blick bleibt.",
-          "text": "Ein Modul, das eine Art Plate aufgestellt präsentiert. Die Basis passt in dieselbe Aufnahme wie jedes andere Teil. Neigung und Stabilität müssen noch geprüft werden.",
+          "text": "Ein Modul, das ausgewählte Art Plates leicht geneigt präsentiert. Seine eigene Basis nutzt dieselbe Aufnahme wie die übrigen Module.",
           "parts": [
             "Präsentationsmodul",
             "Gemeinsame Aufnahme",
@@ -641,7 +641,7 @@ export const modularContent = {
           "parts": [
             "Telefonständer",
             "Austauschbare Position",
-            "Stabilität zu prüfen"
+            "Gemeinsame Modulbasis"
           ],
           "img": "kanso-module-stand.svg",
           "alt": "Quadratische Basis mit geneigtem schwarzem Telefonständer."
