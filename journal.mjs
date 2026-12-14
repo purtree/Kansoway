@@ -15,31 +15,55 @@ export const journal = {
       ]
     },
     {
-      slug: 'bez-aplikace',
-      kind: 'Ovládání a elektronika',
-      title: 'Když stačí tlačítko',
-      summary: 'Rozsvítit si u stolu by mělo být snadné. U každé funkce proto řešíme, jak ji ovládat a jestli k tomu potřebuje aplikaci.',
-      image: 'kanso-link-evening.webp',
-      alt: 'Vizualizace stolu s dřevěnou poličkou Kanso-Link ve večerním světle.',
-      paragraphs: [
-        ['Rozsvítit a pokračovat v práci', 'Když si chcete večer rozsvítit u stolu, potřebujete snadno najít vypínač. Pro podobné úkony nám vyhovuje tlačítko nebo otočný ovladač přímo na zařízení. I při návrhu Kanso-Linku se nejdřív ptáme, co má člověk udělat a jak mu to usnadnit.'],
-        ['K čemu by byla aplikace', 'Aplikace může pomoci třeba s podrobnějším nastavením. U každé takové funkce si chceme ujasnit, jestli bude vyžadovat účet, internet nebo konkrétní telefon. A také co zůstane použitelné, když se člověk nepřihlásí, vymění telefon nebo mu vypadne připojení. O tom potřebujeme rozhodnout už při navrhování výrobku.'],
-        ['Co bude za několik let', 'Při návrhu potřebujeme počítat i s tím, co se stane, když se přestane aktualizovat aplikace nebo se porouchá elektronika. Chceme vědět, zda půjde zařízení dál ovládat, obnovit jeho nastavení nebo vyměnit vadný díl. To ovlivní, jak jednotlivé díly navrhneme a spojíme.'],
-        ['Jak o tom uvažujeme u Kanso-Linku', 'Kanso-Link je zatím návrh. Chceme, aby k běžnému používání stačilo samotné zařízení. O ovládání, napájení a případném využití softwaru rozhodneme při přípravě prototypu. Pak vyzkoušíme, jak se s ním skutečně pracuje.']
+      "slug": "detail",
+      "kind": "Ze studia",
+      "title": "Proč záleží na drobnostech",
+      "summary": "Věci, které máte celý den na stole, si zaslouží své místo. A někdy stačí změnit jediný detail.",
+      "image": "kanso-module-pen.svg",
+      "alt": "Studie modulu s odkládací drážkou pro pero.",
+      "paragraphs": [
+        [
+          "Malé věci, které používáme pořád",
+          "Na stole míváme pero, telefon, klíče, sluchátka a poznámky. Nejde o velké vybavení, přesto dokážou pracovní místo zaplnit. Zajímá nás, jestli jim můžeme vytvořit jednoduché, dobře dostupné místo."
+        ],
+        [
+          "Tvar není jen ozdoba",
+          "Drážka pro pero musí mít správnou hloubku. Tácek se musí dát snadno vyčistit. Stojánek na telefon potřebuje stabilitu. I drobný díl má mít dobrý důvod, proč vypadá právě tak, jak vypadá."
+        ],
+        [
+          "Všechno v jednom systému",
+          "Kanso-Link staví na myšlence výměnných modulů. Místo samostatných předmětů rozházených po desce počítáme s jedním rastrem, do kterého zapadají praktické doplňky i autorské výtvarné díly."
+        ],
+        [
+          "Co ještě musíme vyzkoušet",
+          "Přesné rozměry, uchycení a materiálové kombinace jsou zatím návrhem. Teprve prototyp ukáže, co se dobře používá a co je potřeba upravit."
+        ]
       ]
     },
     {
-      slug: 'modularita',
-      kind: 'Ze studia',
-      title: 'Proč navrhujeme vyměnitelné díly',
-      summary: 'Telefon chcete mít blíž, klávesnici na chvíli uklidit. Kanso-Link navrhujeme tak, abyste si stůl mohli uspořádat podle sebe.',
-      image: 'kanso-link-change.webp',
-      alt: 'Vizualizace vyjmutí černého modulu z dřevěné poličky Kanso-Link.',
-      paragraphs: [
-        ['Stůl se během dne mění', 'Telefon chcete mít na jedné straně, zápisník na druhé. Když začnete psát rukou, hodí se místo, kam odložit klávesnici. Proto Kanso-Link navrhujeme jako poličku s výměnnými moduly: aby se dal přizpůsobit tomu, co zrovna u stolu děláte.'],
-        ['Vyměnit jen to, co potřebujete', 'Chceme, aby dřevěná polička mohla zůstat na stole, i když vám časem přestane vyhovovat některý z doplňků. Tácek by šlo nahradit stojánkem na telefon a poškozený díl vyměnit samostatně. Aby to fungovalo i za několik let, musíme vyřešit způsob uchycení a dostupnost náhradních dílů.'],
-        ['Jak budou díly držet pohromadě', 'U prototypu chceme vyzkoušet, zda moduly pevně sedí, jdou snadno vyjmout a vydrží opakované přestavování. Budeme sledovat i to, jak se čistí mezery mezi jednotlivými díly. U nabíjecího modulu k tomu přibude kontrola napájení, zahřívání a elektrických kontaktů. To všechno je potřeba ověřit na skutečné sestavě.'],
-        ['Kde jsme teď', 'V návrhu pracujeme s poličkou z březové překližky s jasanovou dýhou a s černými hliníkovými prvky. Obrázky ukazují, jak by mohly vypadat společně. Přesnou podobu modulů, jejich uchycení a funkce budeme řešit při přípravě prototypu.']
+      "slug": "modularita",
+      "kind": "Kanso-Link Studio",
+      "title": "Proč navrhujeme vyměnitelné díly",
+      "summary": "Art Plate, tácek i stojánek patří do stejného rastru. Díky tomu může mít každý pracovní stůl trochu jinou podobu.",
+      "image": "kanso-system-gallery.svg",
+      "alt": "Koncept poličky s výměnnými výtvarnými a praktickými moduly.",
+      "paragraphs": [
+        [
+          "Jeden základ, různé sestavy",
+          "Někdo chce mít před sebou autorský motiv. Jiný potřebuje místo pro telefon, pero a klíče. Kanso-Link navrhujeme jako společný základ pro obojí. Každý prvek je samostatný modul s vlastním místem v poličce."
+        ],
+        [
+          "Umění patří přímo do systému",
+          "Art Plate není obrázek přilepený na nábytek. Je to výměnný díl se stejnou základnou jako ostatní moduly. Motiv může být gravírovaný, reliéfní nebo navržený společně s výtvarníkem. Gallery Dock by zase umožnil vybranou desku vystavit pod jiným úhlem."
+        ],
+        [
+          "Doplňky, které mají smysl",
+          "Tray, Stand nebo Pen Cradle mají pomáhat při běžné práci. Když některý z nich nepoužíváte, můžete na jeho místo vložit hladký Blank. Pracovní plocha díky tomu zůstane ucelená."
+        ],
+        [
+          "Co ukáže prototyp",
+          "Zásadní bude přesnost uchycení, odolnost povrchu, stabilita zvýšených modulů a snadné čištění. Teprve po těchto zkouškách rozhodneme o konkrétních provedeních a prvních edicích."
+        ]
       ]
     }
   ],
@@ -59,31 +83,55 @@ export const journal = {
       ]
     },
     {
-      slug: 'without-an-app',
-      kind: 'Design notes',
-      title: 'When an object needs no extra app',
-      summary: 'Direct controls, connected features and the dependencies we consider when designing an object.',
-      image: 'kanso-link-evening.webp',
-      alt: 'A workspace concept with a wooden base and dark modules.',
-      paragraphs: [
-        ['Controls within reach', 'When thinking about a workspace, we start with ordinary actions: switching on a light, putting down a phone, moving something closer. For every proposed function, we ask where its control belongs. A button or dial can be a good choice when its purpose is clear and it is easy to find during use.'],
-        ['What a connection adds', 'An app can offer useful settings or another specific function. It also brings requirements: a compatible phone, updates and sometimes an account. Design decisions should include what happens when someone changes their phone or loses their connection. We want to examine each dependency before making it part of the product and its everyday operation.'],
-        ['Use over time', 'Electronics also raise questions about the years ahead. How will basic functions remain accessible if software changes? Can settings be reset on the device itself? Which part needs servicing, and which can keep working? The answers influence controls, construction and instructions. Clear, understandable operation therefore needs a place in the design process from the beginning.'],
-        ['Questions for Kanso-Link', 'Kanso-Link is currently a concept for a modular desk system. We are considering which functions need electronics and how people would operate them. Independent operation of basic elements is one design goal. Controls, power supply and software dependencies are still open questions. Their final form needs to follow real use and verification with a working prototype.']
+      "slug": "meaningful-details",
+      "kind": "From the studio",
+      "title": "Why small details matter",
+      "summary": "The things we keep on a desk deserve a place of their own. Sometimes a small change is enough.",
+      "image": "kanso-module-pen.svg",
+      "alt": "Concept of the modular Pen Cradle.",
+      "paragraphs": [
+        [
+          "The things we reach for",
+          "A pen, a phone, keys and headphones can fill a desk even though none is particularly large. We are interested in giving those essentials a place that feels natural."
+        ],
+        [
+          "A shape should earn its place",
+          "A pen groove needs the right depth. A tray should be easy to clean. A phone stand must stay stable. Each small detail needs a reason to exist."
+        ],
+        [
+          "A shared system",
+          "Kanso-Link is built around interchangeable modules. Practical accessories and artwork share the same proposed grid rather than becoming unrelated objects across a desk."
+        ],
+        [
+          "What comes next",
+          "Dimensions, fastening and materials are still design work. Physical prototypes will show which ideas work in everyday use."
+        ]
       ]
     },
     {
-      slug: 'modularity',
-      kind: 'From the studio',
-      title: 'Why we design in parts',
-      summary: 'Work changes from day to day. We are exploring how individual components could adapt with it.',
-      image: 'kanso-link-change.webp',
-      alt: 'A study of the Kanso-Link modular system in wood and dark metal.',
-      paragraphs: [
-        ['One desk, different days', 'Some days, a desk holds a laptop and an open notebook. On others, someone needs a clear surface for drawing or room for a second monitor. Desk sizes and preferred working positions vary too. Kanso-Link begins with a question: could a few carefully designed parts help a workspace adapt to those changing needs?'],
-        ['What stays and what changes', 'The concept separates a base from individual modules. The base would organise the space; each component would serve a defined purpose. We want to explore whether a worn or unwanted part could be replaced while the rest stays in use. That calls for considered connections, access to components and, eventually, available spare parts.'],
-        ['Every connection needs attention', 'A modular design introduces interfaces that need to fit accurately. Stability during use, cleaning between parts and repeated assembly all need consideration. Electronic components bring further questions about power, heat and contact protection. These properties require a real prototype. A visual study can communicate the direction, but it cannot establish how the finished assembly will behave.'],
-        ['Where we are today', 'Kanso-Link is a study for our own system, exploring a wooden base and aluminium elements. Replaceable components, straightforward operation and adaptability are design goals. The exact modules, their functions and their connections remain open. The next step is to define how each part would be used, then develop and assess an initial working solution.']
+      "slug": "modularity",
+      "kind": "Kanso-Link Studio",
+      "title": "Why we design in interchangeable parts",
+      "summary": "Artwork, a tray and a phone stand can share one modular grid. Each desk can be arranged a little differently.",
+      "image": "kanso-system-gallery.svg",
+      "alt": "Concept wooden shelf with interchangeable art and desk accessory modules.",
+      "paragraphs": [
+        [
+          "One base, many compositions",
+          "Some people want original artwork in view. Others need a place for a phone, pen and keys. Kanso-Link is being designed as one common base for both. Every part is a module with its own position in the shelf."
+        ],
+        [
+          "Artwork belongs in the system",
+          "Art Plate is not an image added to a finished product. It is an interchangeable part designed for the same interface as other modules. It could be engraved, sculpted or developed with an artist. Gallery Dock would display selected plates at an angle."
+        ],
+        [
+          "Useful accessories",
+          "Tray, Stand and Pen Cradle are everyday functional pieces. An unused position can be filled with a smooth Blank module so the surface remains visually complete."
+        ],
+        [
+          "Prototype before product",
+          "Fit, surface resistance, stability and cleaning all need physical tests. We will decide on the first editions only after we have explored those details."
+        ]
       ]
     }
   ],
@@ -103,31 +151,55 @@ export const journal = {
       ]
     },
     {
-      slug: 'ohne-app',
-      kind: 'Designgedanken',
-      title: 'Wenn ein Gegenstand keine zusätzliche App braucht',
-      summary: 'Direkte Bedienung, vernetzte Funktionen und die Abhängigkeiten, die beim Entwerfen berücksichtigt werden müssen.',
-      image: 'kanso-link-evening.webp',
-      alt: 'Arbeitsplatzkonzept mit einer Holzbasis und dunklen Modulen.',
-      paragraphs: [
-        ['Bedienung in Reichweite', 'Beim Entwerfen eines Arbeitsplatzes beginnen wir mit alltäglichen Handgriffen: Licht einschalten, das Telefon ablegen, etwas näher heranziehen. Bei jeder geplanten Funktion fragen wir uns, wo ihre Bedienung hingehört. Eine Taste oder ein Drehknopf kann sinnvoll sein, wenn die Funktion unmittelbar verständlich ist und das Bedienelement während der Nutzung leicht gefunden wird.'],
-        ['Was eine Verbindung mitbringt', 'Eine App kann nützliche Einstellungen oder eine andere konkrete Funktion ermöglichen. Gleichzeitig entstehen Voraussetzungen: ein kompatibles Telefon, Aktualisierungen und manchmal ein Benutzerkonto. Zum Entwurf gehört deshalb die Frage, was bei einem Telefonwechsel oder einer unterbrochenen Verbindung passiert. Jede solche Abhängigkeit möchten wir prüfen, bevor sie Bestandteil des Produkts und seiner täglichen Nutzung wird.'],
-        ['Nutzung über mehrere Jahre', 'Bei Elektronik interessiert uns auch die längere Perspektive. Wie bleiben Grundfunktionen erreichbar, wenn sich die Software verändert? Lassen sich Einstellungen direkt am Gerät zurücksetzen? Welcher Teil braucht eine Reparatur, welcher kann weiterverwendet werden? Die Antworten beeinflussen Bedienung, Konstruktion und Anleitung. Verständliche Nutzung gehört deshalb von Anfang an zu den Aufgaben des Produktentwurfs.'],
-        ['Fragen für Kanso-Link', 'Kanso-Link ist derzeit ein Konzept für ein modulares Schreibtischsystem. Wir überlegen, welche Funktionen Elektronik benötigen und wie sie sich bedienen lassen. Die eigenständige Nutzung grundlegender Elemente ist eines der Entwurfsziele. Bedienung, Stromversorgung und Softwareabhängigkeiten sind noch offen. Ihre konkrete Gestaltung muss sich aus der tatsächlichen Verwendung und der Prüfung eines funktionsfähigen Prototyps ergeben.']
+      "slug": "details",
+      "kind": "Aus dem Studio",
+      "title": "Warum kleine Details wichtig sind",
+      "summary": "Die Dinge, die täglich auf dem Schreibtisch liegen, verdienen einen eigenen Platz.",
+      "image": "kanso-module-pen.svg",
+      "alt": "Konzept eines modularen Stiftehalters.",
+      "paragraphs": [
+        [
+          "Was wir täglich benutzen",
+          "Stift, Telefon, Schlüssel und Kopfhörer nehmen Platz ein, obwohl sie klein sind. Wir möchten diesen Dingen einen gut erreichbaren Platz geben."
+        ],
+        [
+          "Auch die Form hat eine Aufgabe",
+          "Die Vertiefung für einen Stift muss die richtige Tiefe haben. Eine Schale sollte sich leicht reinigen lassen. Ein Telefonständer muss stabil sein. Jedes Detail braucht einen Grund."
+        ],
+        [
+          "Alles gehört zusammen",
+          "Kanso-Link wird als System austauschbarer Module entworfen. Praktisches Zubehör und künstlerische Einsätze nutzen dasselbe vorgesehene Raster."
+        ],
+        [
+          "Was noch zu prüfen ist",
+          "Maße, Verbindung und Materialien sind Gegenstand der Entwicklung. Erst der Prototyp zeigt, welche Lösungen sich im Alltag bewähren."
+        ]
       ]
     },
     {
-      slug: 'modularitaet',
-      kind: 'Aus dem Studio',
-      title: 'Warum wir in einzelnen Teilen denken',
-      summary: 'Arbeitsweisen verändern sich. Wir untersuchen, wie eine Zusammenstellung einzelner Elemente darauf reagieren könnte.',
-      image: 'kanso-link-change.webp',
-      alt: 'Studie des modularen Systems Kanso-Link aus Holz und dunklem Metall.',
-      paragraphs: [
-        ['Ein Tisch, unterschiedliche Tage', 'Manchmal liegen ein Notebook und ein aufgeschlagenes Notizbuch auf dem Tisch. An anderen Tagen wird eine freie Fläche zum Zeichnen oder Platz für einen zweiten Monitor gebraucht. Auch Tischgrößen und bevorzugte Arbeitspositionen unterscheiden sich. Kanso-Link beginnt mit der Frage, ob sich ein Arbeitsplatz durch wenige durchdachte Teile an solche Veränderungen anpassen lässt.'],
-        ['Was bleibt und was sich verändert', 'Im Konzept unterscheiden wir zwischen einer Basis und einzelnen Modulen. Die Basis soll den Raum gliedern, jedes Element eine bestimmte Aufgabe erfüllen. Wir möchten untersuchen, ob sich ein abgenutztes oder nicht mehr benötigtes Teil austauschen lässt. Dafür braucht es durchdachte Verbindungen, zugängliche Komponenten und langfristig auch verfügbare Ersatzteile. Die Aufteilung allein genügt dafür noch nicht.'],
-        ['Jede Verbindung verlangt Aufmerksamkeit', 'Ein modulares System schafft Schnittstellen, die genau zusammenpassen müssen. Stabilität im Gebrauch, Reinigung zwischen den Teilen und wiederholtes Zusammensetzen gehören zu den Fragen des Entwurfs. Bei elektronischen Elementen kommen Stromversorgung, Wärme und Kontaktschutz hinzu. Diese Eigenschaften müssen an einem echten Prototyp geprüft werden. Eine Visualisierung kann die Richtung zeigen, das spätere Verhalten aber nicht bestätigen.'],
-        ['Wo wir heute stehen', 'Kanso-Link ist eine Studie für ein eigenes System mit einer Holzbasis und Aluminiumelementen. Austauschbare Teile, einfache Bedienung und Anpassbarkeit an verschiedene Arbeitsweisen sind Entwurfsziele. Die genaue Form der Module, ihre Funktionen und Verbindungen bleiben offen. Als Nächstes sollen die Anwendungen der einzelnen Teile beschrieben und darauf aufbauend erste funktionsfähige Lösungen entwickelt und geprüft werden.']
+      "slug": "modularitaet",
+      "kind": "Kanso-Link Studio",
+      "title": "Warum wir in austauschbaren Teilen denken",
+      "summary": "Art Plate, Ablage und Telefonständer teilen sich dasselbe Raster. Jeder Schreibtisch kann anders aussehen.",
+      "image": "kanso-system-gallery.svg",
+      "alt": "Konzept einer Holzablage mit austauschbaren Kunst- und Zubehörmodulen.",
+      "paragraphs": [
+        [
+          "Eine Basis, viele Zusammenstellungen",
+          "Manche möchten ein Kunstmotiv im Blick haben. Andere brauchen einen Platz für Telefon, Stift und Schlüssel. Kanso-Link soll eine gemeinsame Grundlage für beides bieten. Jedes Teil ist als eigenes Modul vorgesehen."
+        ],
+        [
+          "Kunst als Teil des Systems",
+          "Art Plate ist kein Bild auf einem fertigen Möbelstück, sondern ein austauschbarer Einsatz. Gravuren, Reliefs und künstlerische Kooperationen können sich in demselben Format entfalten. Mit Gallery Dock ließen sich ausgewählte Motive aufgerichtet zeigen."
+        ],
+        [
+          "Zubehör für den Alltag",
+          "Tray, Stand und Pen Cradle haben praktische Aufgaben. Eine freie Position lässt sich mit einem glatten Blank schließen, damit die Ablage als Ganzes ruhig wirkt."
+        ],
+        [
+          "Was der Prototyp zeigen muss",
+          "Passgenauigkeit, Oberflächen, Stabilität und Reinigung müssen wir erst prüfen. Danach entscheiden wir über die konkrete Form und die ersten Editionen."
+        ]
       ]
     }
   ]

@@ -1,55 +1,90 @@
-import {studioTeaser, studioArt} from './teasers.mjs';
-/** Presentation of a proposed product, with six original visual studies. */
-export function studioPage({c,l,esc,image,homeHref,journalHref}) {
-  const assets = {
-    workspace: ['kanso-link-workspace.webp', c.imageAlts.workspace, c.scenes.items[0].title],
-    art: ['kanso-art-inserts-study.svg', c.imageAlts.art, c.modules.items[0].title],
-    modules: ['kanso-link-modules.webp', c.imageAlts.modules, c.modules.title],
-    change: ['kanso-link-change.webp', c.imageAlts.change, c.modules.items[0].title],
-    detail: ['kanso-link-detail.webp', c.imageAlts.detail, c.modules.items[1].title],
-    compact: ['kanso-link-compact.webp', c.imageAlts.compact, c.scenes.items[1].title],
-    evening: ['kanso-link-evening.webp', c.imageAlts.evening, c.scenes.items[2].title],
-  };
+import {modularContent} from './modular-content.mjs';
+export function studioPage({l,esc,image,homeHref,journalHref}){
+  const c=modularContent[l];
+  if(!c)throw new Error('Unsupported language: '+l);
   const b=l==='cs'?'./':'../';
-  const attrs=id=>`data-lightbox-open data-gallery-id="${id}" data-gallery-src="${b}assets/${assets[id][0]}" data-gallery-alt="${esc(assets[id][1])}" data-gallery-caption="${esc(assets[id][2])}" aria-haspopup="dialog"`;
-  const visual=(id,extra='',eager=false)=>`<figure class="link-visual ${extra}"><div class="link-image-wrap">${image(l,assets[id][0],assets[id][1],`width="1536" height="1024" ${eager?'fetchpriority="high"':'loading="eager" fetchpriority="low"'} decoding="async"`)}<button class="image-zoom" ${attrs(id)} aria-label="${esc(c.gallery.open+': '+assets[id][2])}">${esc(c.gallery.open)}<span class="zoom-symbol" aria-hidden="true"></span></button></div><figcaption>${esc(assets[id][2])}</figcaption></figure>`;
-  const draft=(label,body)=>`mailto:petr@stillma.com?subject=${encodeURIComponent('Kanso Way — Kanso-Link / '+label)}&body=${encodeURIComponent(body)}`;
-  const firstOption=c.feedback.options[0];
+  const picture=(src,alt,attrs='')=>image(l,src,alt,attrs);
+  const lightboxAttrs=(id,src,alt,caption)=>`data-lightbox-open data-gallery-id="${esc(id)}" data-gallery-src="${b}assets/${esc(src)}" data-gallery-alt="${esc(alt)}" data-gallery-caption="${esc(caption)}" aria-haspopup="dialog"`;
+  const visual=(id,src,alt,caption,classes='',priority=false)=>{
+    return `<figure class="kl-visual ${classes}"><div class="kl-visual-image">${picture(src,alt,`width="${src.startsWith('kanso-module')?'1200':'1500'}" height="${src.startsWith('kanso-module')?'850':'960'}" ${priority?'fetchpriority="high"':'loading="lazy"'} decoding="async"`)}<button class="kl-zoom" type="button" ${lightboxAttrs(id,src,alt,caption)} aria-label="${esc(c.gallery.open+': '+caption)}"><span aria-hidden="true">↗</span><span>${esc(c.gallery.open)}</span></button></div><figcaption>${esc(caption)}</figcaption></figure>`;
+  };
+  const draft=(choice)=>`mailto:petr@stillma.com?subject=${encodeURIComponent('Kanso Way — Kanso-Link / '+choice.label)}&body=${encodeURIComponent(choice.body)}`;
+  const modules=c.modules.tabs;
+  if(modules.length!==6||new Set(modules.map(x=>x.id)).size!==6)throw new Error('Studio module data must include six unique modules.');
+  const first=c.interest.choices[0];
   return `
-<section class="link-hero frame" aria-labelledby="link-title">
-  <a class="text-link breadcrumb" href="${esc(homeHref)}#studio">${esc(c.back)}</a>
-  <div class="link-hero-heading"><div><p class="eyebrow">${esc(c.eyebrow)}</p><h1 id="link-title">${esc(c.title)}</h1></div><p class="link-lead">${esc(c.lead)}</p></div>
-  <div class="link-hero-intro"><p>${esc(c.intro)}</p><nav class="link-section-links" aria-label="${esc(c.title)}"><a class="button" href="#art-editions">${esc(c.moduleCta)}</a><a class="text-link" href="#modules">${esc(c.useCta)}</a></nav></div>
-  ${visual('workspace','link-hero-visual',true)}
-  <p class="link-concept-note">${esc(c.conceptNote)}</p>
+<section class="kl-hero frame" aria-labelledby="kl-title">
+  <a class="text-link kl-breadcrumb" href="${esc(homeHref)}#studio">${esc(c.breadcrumb)}</a>
+  <div class="kl-hero-grid">
+    <div class="kl-hero-copy">
+      <p class="eyebrow">${esc(c.kicker)}</p>
+      <h1 id="kl-title">${esc(c.title)}</h1>
+      <h2 class="kl-hero-tagline">${esc(c.heroTitle)}</h2>
+      <p class="kl-hero-lead">${esc(c.heroText)}</p>
+      <div class="kl-hero-actions"><a class="button" href="#art-editions">${esc(c.heroPrimary)}</a><a class="text-link" href="#modules">${esc(c.heroSecondary)}</a></div>
+      <p class="kl-hero-status">${esc(c.eyebrowFooter)}</p>
+    </div>
+    ${visual('kl-scene','kanso-system-gallery.svg',c.heroAlt,c.heroCaption,'kl-hero-visual',true)}
+  </div>
+  <div class="kl-three-facts">${c.introTriplet.map(([no,title,text])=>`<div class="kl-fact"><span>${esc(no)}</span><div><h3>${esc(title)}</h3><p>${esc(text)}</p></div></div>`).join('')}</div>
 </section>
 
-${studioArt({l,esc,image})}
-<section class="link-modules" id="modules" aria-labelledby="modules-title"><div class="frame">
-  <div class="section-heading"><div><p class="eyebrow">${esc(c.modules.eyebrow)}</p><h2 id="modules-title">${esc(c.modules.title)}</h2></div><p class="section-intro">${esc(c.modules.intro)}</p></div>
-  <div data-tabs="modules" data-scroll-target="modules" class="link-module-explorer">
-    <div class="tab-list link-tabs module-tabs" role="tablist" aria-label="${esc(c.modules.title)}">${c.modules.items.map((m,i)=>`<button role="tab" id="module-${m.id}" data-hash="module-${m.id}" aria-controls="module-panel-${m.id}" aria-selected="${i===0}" tabindex="${i===0?0:-1}"><span class="tab-number" aria-hidden="true">0${i+1}</span><span>${esc(m.name)}</span><span class="tab-description">${esc(m.title)}</span></button>`).join('')}</div>
-    ${c.modules.items.map((m,i)=>`<div id="module-panel-${m.id}" class="link-module-panel" role="tabpanel" aria-labelledby="module-${m.id}" tabindex="0" ${i?'hidden':''}>${visual(['art','change','detail'][i])}<div class="link-module-copy"><p class="eyebrow">0${i+1} / ${esc(m.name)}</p><h3>${esc(m.title)}</h3><p>${esc(m.body)}</p><p class="link-module-state">${esc(m.stage)}</p></div></div>`).join('')}
-  </div>
+<section class="kl-art" id="art-editions" aria-labelledby="kl-art-title"><div class="frame kl-art-grid">
+  <div class="kl-art-copy"><p class="eyebrow">${esc(c.art.kicker)}</p><h2 id="kl-art-title">${esc(c.art.title)}</h2><p class="kl-art-desc">${esc(c.art.desc)}</p>
+  <div class="kl-art-editions">${c.art.editions.map(([name,desc],i)=>`<div><span class="kl-number">0${i+1}</span><div><h3>${esc(name)}</h3><p>${esc(desc)}</p></div></div>`).join('')}</div>
+  <p class="kl-art-note">${esc(c.art.smallPrint)}</p>
+  <a href="#modules" class="text-link light">${esc(c.heroSecondary)}</a></div>
+  ${visual('kl-art','kanso-art-inserts-study.svg',c.art.alt,c.art.caption,'kl-art-image')}
 </div></section>
 
-<section class="link-use-cases frame" id="use-cases" aria-labelledby="use-title">
-  <div class="section-heading"><div><p class="eyebrow">${esc(c.scenes.eyebrow)}</p><h2 id="use-title">${esc(c.scenes.title)}</h2></div><p class="section-intro">${esc(c.scenes.intro)}</p></div>
-  <div data-tabs="scenes" data-scroll-target="use-cases" class="link-scene-explorer">
-    <div class="tab-list link-tabs scene-tabs" role="tablist" aria-label="${esc(c.scenes.tabLabel)}">${c.scenes.items.map((s,i)=>`<button role="tab" id="scene-${s.id}" data-hash="scene-${s.id}" data-mail-label="${esc(s.mailLabel)}" data-studio-topic="${esc(s.id)}" aria-controls="scene-panel-${s.id}" aria-selected="${i===0}" tabindex="${i===0?0:-1}"><span class="tab-number" aria-hidden="true">0${i+1}</span><span>${esc(s.title)}</span></button>`).join('')}</div>
-    ${c.scenes.items.map((s,i)=>`<div id="scene-panel-${s.id}" class="link-scene-panel" role="tabpanel" aria-labelledby="scene-${s.id}" tabindex="0" ${i?'hidden':''}>${visual(['workspace','compact','evening'][i])}<div class="link-scene-copy"><p class="eyebrow">0${i+1} / KANSO-LINK</p><h3>${esc(s.title)}</h3><p>${esc(s.body)}</p><ul>${s.parts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><a class="text-link" href="#studio-feedback">${esc(c.feedback.cta)}</a></div></div>`).join('')}
+<section class="kl-interface frame" id="interface" aria-labelledby="kl-interface-title">
+  <div class="kl-section-head"><div><p class="eyebrow">${esc(c.system.kicker)}</p><h2 id="kl-interface-title">${esc(c.system.title)}</h2></div><p>${esc(c.system.desc)}</p></div>
+  <div class="kl-interface-grid">
+    ${visual('kl-interface','kanso-interface-study.svg',c.system.visualAlt,c.system.visualCaption,'kl-interface-visual')}
+    <div class="kl-interface-list">${c.system.traits.map(([h,p],i)=>`<div class="kl-interface-trait"><span class="kl-number">0${i+1}</span><div><h3>${esc(h)}</h3><p>${esc(p)}</p></div></div>`).join('')}</div>
   </div>
 </section>
 
-<section class="link-making frame" aria-labelledby="making-title"><div class="link-materials">
-  <div><p class="eyebrow">${esc(c.materials.eyebrow)}</p><h2 id="making-title">${esc(c.materials.title)}</h2><p class="link-making-intro">${esc(c.materials.intro)}</p><a class="text-link" href="${esc(journalHref)}">${esc(c.exchange.title)}</a></div>
-  <div class="link-material-list">${c.materials.items.map((m,i)=>`<div><span class="material-number" aria-hidden="true">0${i+1}</span><div><h3>${esc(m.title)}</h3><p>${esc(m.body)}</p></div></div>`).join('')}</div>
-</div><div class="link-exchange"><div><p class="eyebrow">${esc(c.exchange.eyebrow)}</p><p>${esc(c.exchange.body)}</p></div><ol>${c.exchange.steps.map((s,i)=>`<li><span aria-hidden="true">0${i+1}</span><p>${esc(s)}</p></li>`).join('')}</ol></div></section>
+<section class="kl-modules" id="modules" aria-labelledby="kl-modules-title"><div class="frame">
+  <div class="kl-section-head"><div><p class="eyebrow">${esc(c.modules.kicker)}</p><h2 id="kl-modules-title">${esc(c.modules.title)}</h2></div><p>${esc(c.modules.desc)}</p></div>
+  <div class="kl-module-catalog" data-tabs="modules" data-scroll-target="modules">
+    <div class="kl-module-tabs" role="tablist" aria-label="${esc(c.modules.tabLabel)}">
+      ${modules.map((m,i)=>`<button role="tab" id="module-${m.id}" aria-controls="module-panel-${m.id}" aria-selected="${i===0}" tabindex="${i===0?0:-1}" data-hash="module-${m.id}"><span class="kl-tab-index">0${i+1}</span><span>${esc(m.name)}</span><small>${esc(m.tag)}</small></button>`).join('')}
+    </div>
+    ${modules.map((m,i)=>`<div id="module-panel-${m.id}" role="tabpanel" aria-labelledby="module-${m.id}" class="kl-module-panel" tabindex="0" ${i?'hidden':''}>
+      ${visual('kl-'+m.id,m.img,m.alt,m.name,'kl-module-photo')}
+      <div class="kl-module-info"><p class="eyebrow">${esc(m.tag)} / 0${i+1}</p><h3>${esc(m.title)}</h3><p class="kl-module-desc">${esc(m.text)}</p><ul>${m.parts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul><p class="kl-concept-status">${esc(c.modules.status)}</p><a class="text-link" href="#studio-feedback">${esc(c.interest.button)}</a></div>
+    </div>`).join('')}
+  </div>
+  <noscript><style>.kl-module-tabs{display:none}.kl-module-panel[hidden]{display:grid!important}.kl-module-panel{margin-bottom:38px}</style></noscript>
+</div></section>
 
-${studioTeaser({l,esc,image})}
-<section class="link-feedback" id="studio-feedback" aria-labelledby="feedback-title"><div class="frame interest-layout"><div><p class="eyebrow">${esc(c.feedback.eyebrow)}</p><h2 id="feedback-title">${esc(c.feedback.title)}</h2><p>${esc(c.feedback.body)}</p></div><div class="interest-controls"><label for="studio-topic">${esc(c.feedback.label)}</label><select id="studio-topic" data-studio-topic>${c.feedback.options.map((o,i)=>`<option value="${esc(o.value||c.scenes.items[i]?.id||'other')}" data-mail-label="${esc(o.label)}" data-mail-body="${esc(o.body)}">${esc(o.label)}</option>`).join('')}</select><a class="button" data-studio-link href="${esc(draft(firstOption.label,firstOption.body))}">${esc(c.feedback.cta)}</a><p class="mail-note">${esc(c.feedback.note)}</p><a class="interest-email" href="mailto:petr@stillma.com">petr@stillma.com</a></div></div></section>
+<section class="kl-compositions frame" id="compositions" aria-labelledby="kl-compositions-title">
+  <div class="kl-section-head"><div><p class="eyebrow">${esc(c.compositions.kicker)}</p><h2 id="kl-compositions-title">${esc(c.compositions.title)}</h2></div><p>${esc(c.compositions.desc)}</p></div>
+  <div class="kl-composition-grid">${c.compositions.items.map((it,i)=>`<article class="kl-composition-card">
+    ${visual('kl-composition-'+i,it.image,it.alt,it.title,'kl-composition-image')}
+    <div class="kl-composition-content"><span class="kl-number">0${i+1}</span><h3>${esc(it.title)}</h3><p>${esc(it.subtitle)}</p><p class="kl-composition-components">${esc(it.text)}</p></div>
+    </article>`).join('')}</div>
+  <p class="kl-fineprint">${esc(c.compositions.disclaimer)}</p>
+</section>
 
-<dialog class="lightbox link-lightbox" aria-label="${esc(c.gallery.title)}"><div class="lightbox-head"><span>Kanso-Link</span><button data-lightbox-close aria-label="${esc(c.gallery.close)}">${esc(c.gallery.close)}<span class="close-symbol" aria-hidden="true"></span></button></div>${image(l,assets.workspace[0],assets.workspace[1],'data-lightbox-image width="1536" height="1024" loading="lazy"')}<div class="lightbox-bottom"><p data-lightbox-caption>${esc(assets.workspace[2])}</p><div class="lightbox-controls"><button data-lightbox-prev aria-label="${esc(c.gallery.prev)}">←</button><span data-lightbox-count aria-live="polite" aria-atomic="true">1 / 6</span><button data-lightbox-next aria-label="${esc(c.gallery.next)}">→</button></div></div></dialog>
-<noscript><style>.link-module-panel[hidden],.link-scene-panel[hidden]{display:grid!important}.link-tabs{display:none}.link-module-panel,.link-scene-panel{margin-top:3rem}.link-feedback label,.link-feedback select,.link-feedback [data-studio-link]{display:none}</style></noscript>
+<section class="kl-drops" id="editions" aria-labelledby="kl-drops-title"><span id="future" class="kl-anchor-alias" aria-hidden="true"></span><div class="frame kl-drops-grid">
+ <div><p class="eyebrow">${esc(c.editions.kicker)}</p><h2 id="kl-drops-title">${esc(c.editions.title)}</h2><p class="kl-drops-lead">${esc(c.editions.desc)}</p></div>
+ <div class="kl-drops-details">${c.editions.tiles.map(([h,p],i)=>`<div><span class="kl-number">0${i+1}</span><div><h3>${esc(h)}</h3><p>${esc(p)}</p></div></div>`).join('')}<p class="kl-fineprint">${esc(c.editions.note)}</p><a class="text-link" href="#studio-feedback">${esc(c.interest.button)}</a></div>
+</div></section>
+
+<section class="kl-contact" id="studio-feedback" aria-labelledby="kl-contact-title"><div class="frame kl-contact-grid">
+ <div><p class="eyebrow">${esc(c.interest.kicker)}</p><h2 id="kl-contact-title">${esc(c.interest.title)}</h2><p>${esc(c.interest.desc)}</p></div>
+ <div class="kl-contact-controls"><label for="studio-topic">${esc(c.interest.label)}</label>
+ <select id="studio-topic" data-studio-topic>${c.interest.choices.map(ch=>`<option value="${esc(ch.id)}" data-mail-label="${esc(ch.label)}" data-mail-body="${esc(ch.body)}">${esc(ch.label)}</option>`).join('')}</select>
+ <a class="button" data-studio-link href="${esc(draft(first))}">${esc(c.interest.button)}</a><p class="kl-fineprint">${esc(c.interest.note)}</p>
+ <a class="kl-contact-email" href="mailto:petr@stillma.com">petr@stillma.com</a></div>
+</div></section>
+
+<dialog class="lightbox link-lightbox kl-dialog" aria-label="${esc(c.gallery.label)}">
+ <div class="lightbox-head"><span>Kanso-Link</span><button data-lightbox-close aria-label="${esc(c.gallery.close)}">${esc(c.gallery.close)}<span class="close-symbol" aria-hidden="true"></span></button></div>
+ ${picture('kanso-system-gallery.svg',c.heroAlt,'data-lightbox-image width="1500" height="960" loading="lazy"')}
+ <div class="lightbox-bottom"><p data-lightbox-caption>${esc(c.heroCaption)}</p><div class="lightbox-controls"><button data-lightbox-prev aria-label="${esc(c.gallery.prev)}">←</button><span data-lightbox-count aria-live="polite" aria-atomic="true">1 / 12</span><button data-lightbox-next aria-label="${esc(c.gallery.next)}">→</button></div></div>
+</dialog>
 `;
 }

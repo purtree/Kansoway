@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="950" viewBox="0 0 1500 950" role="img" aria-labelledby="tit desc">
+<title id="tit">Kanso-Link — one modular interface</title>
+<desc id="desc">Architectural concept diagram with an ash plywood shelf, square inset sockets, one art plate in position and another elevated above an empty socket. Assembly and connection are illustrative and require prototype testing.</desc>
+<defs>
+ <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2efe8"/><stop offset="1" stop-color="#d2cfc4"/></linearGradient>
+ <linearGradient id="wood" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#dfceb0"/><stop offset=".5" stop-color="#c5b18f"/><stop offset="1" stop-color="#a88e6b"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4f5953"/><stop offset=".45" stop-color="#252e29"/><stop offset="1" stop-color="#0e1611"/></linearGradient>
+ <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e4d7b6"/><stop offset=".55" stop-color="#b39a69"/><stop offset="1" stop-color="#8f704c"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>
+<rect width="1500" height="950" fill="url(#background)"/>
+<ellipse cx="755" cy="730" rx="612" ry="104" fill="#222a25" opacity=".16" filter="url(#soft)"/>
+<g>
+<path d="M142 423L1328 423L1450 721L281 721Z" fill="url(#wood)" stroke="#b09a79" stroke-width="4"/>
+<path d="M281 721L1450 721L1450 791L281 791Z" fill="#a88a63"/>
+<path d="M142 423L281 721L281 791L142 496Z" fill="#bea480"/>
+<g stroke="#826e4e" stroke-opacity=".16" fill="none" stroke-width="2">
+<path d="M210 454Q700 439 1360 467"/><path d="M224 485Q740 471 1379 500"/><path d="M233 524Q740 505 1393 535"/><path d="M250 570Q780 553 1415 579"/>
+</g>
+<path d="M281 733H1450M281 750H1450M281 767H1450" stroke="#483f30" stroke-width="3" stroke-opacity=".17"/>
+</g>
+<g fill="#111915" stroke="#667367" stroke-width="5">
+ <path d="M289 486L502 486L555 622L342 622Z"/>
+ <path d="M573 486L787 486L839 622L626 622Z"/>
+ <path d="M858 486L1071 486L1124 622L911 622Z"/>
+ <path d="M1142 486L1328 486L1380 622L1195 622Z"/>
+</g>
+<g stroke="#bec2b5" stroke-opacity=".4" stroke-width="3" fill="none">
+ <path d="M302 500L489 500L536 606L354 606Z"/>
+ <path d="M586 500L774 500L821 606L639 606Z"/>
+ <path d="M871 500L1057 500L1104 606L923 606Z"/>
+ <path d="M1155 500L1314 500L1359 606L1206 606Z"/>
+</g>
+<g>
+ <path d="M588 503L774 503L816 602L635 602Z" fill="url(#metal)" stroke="#909b8e" stroke-width="4"/>
+ <path d="M620 514L713 537L682 582" stroke="url(#bronze)" stroke-width="4" fill="none"/>
+ <path d="M682 582L751 550L775 585" stroke="url(#bronze)" stroke-width="3" fill="none"/>
+</g>
+<g>
+ <path d="M881 281 L1064 281 L1110 394 L922 394 Z" fill="#111b16" opacity=".28" filter="url(#soft)"/>
+ <path d="M858 247 L1075 247 L1125 369 L911 369 Z" fill="url(#metal)" stroke="#b7c3b4" stroke-width="6"/>
+ <path d="M874 261 L1063 261 L1106 352 L925 352 Z" fill="#202c25" stroke="#8c9a8b" stroke-opacity=".7" stroke-width="2"/>
+ <g stroke="url(#bronze)" stroke-width="2.8" fill="none">
+ <path d="M905 295Q951 273 992 302T1060 310"/>
+ <path d="M914 308Q957 288 998 315T1070 324"/>
+ <path d="M923 321Q970 298 1009 331T1075 338"/>
+ </g>
+ <path d="M996 398 L996 468" stroke="#617468" stroke-dasharray="8 12" stroke-opacity=".75" stroke-width="3"/>
+ <path d="M981 451 L996 471 L1011 451" stroke="#617468" fill="none" stroke-width="3"/>
+</g>
+<g font-family="Arial,sans-serif" fill="#555e54">
+ <text x="74" y="106" font-size="18" letter-spacing="3.6">KANSO WAY / STUDIO</text>
+ <text x="1410" y="106" font-size="15" letter-spacing="2.4" text-anchor="end">INTERFACE STUDY</text>
+ <text x="84" y="856" font-size="16" letter-spacing="3.1">ONE SOCKET / MANY USES</text>
+ <text x="1410" y="856" font-size="15" letter-spacing="2" text-anchor="end">CONCEPT — FIT AND FIXING TO BE TESTED</text>
+</g>
+</svg>

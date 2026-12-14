@@ -7,8 +7,35 @@
   "cleanUrls": false,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/index.html", "destination": "/", "permanent": true },
-    { "source": "/en", "destination": "/en/index.html", "permanent": true },
-    { "source": "/de", "destination": "/de/index.html", "permanent": true }
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en",
+      "destination": "/en/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/de",
+      "destination": "/de/index.html",
+      "permanent": true
+    },
+    {
+      "source": "/bez-aplikace.html",
+      "destination": "/detail.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/without-an-app.html",
+      "destination": "/en/meaningful-details.html",
+      "permanent": true
+    },
+    {
+      "source": "/de/ohne-app.html",
+      "destination": "/de/details.html",
+      "permanent": true
+    }
   ]
 }

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="960" viewBox="0 0 1500 960" role="img" aria-labelledby="tit desc">
+<title id="tit">Kanso-Link artist composition</title><desc id="desc">Editorial concept view of a wooden desk shelf with five matching square sockets holding interchangeable art and desk accessory modules.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0eee7"/><stop offset=".52" stop-color="#e4e0d4"/><stop offset="1" stop-color="#c5c6ba"/></linearGradient>
+<radialGradient id="spot" cx=".35" cy=".2" r=".75"><stop stop-color="#fbfaf5" stop-opacity=".85"/><stop offset="1" stop-color="#faf9ef" stop-opacity="0"/></radialGradient>
+<linearGradient id="ash" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#eadcc3"/><stop offset=".36" stop-color="#d2bd9c"/><stop offset=".68" stop-color="#c1aa84"/><stop offset="1" stop-color="#ab906d"/></linearGradient>
+<linearGradient id="front" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b9a17c"/><stop offset=".5" stop-color="#a88a63"/><stop offset="1" stop-color="#745c40"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4f5c53"/><stop offset=".4" stop-color="#262f2b"/><stop offset="1" stop-color="#0d1311"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ecd8b2"/><stop offset=".55" stop-color="#b08b5d"/><stop offset="1" stop-color="#79603c"/></linearGradient>
+<filter id="shadow" x="-35%" y="-35%" width="180%" height="180%"><feGaussianBlur stdDeviation="30"/></filter>
+<pattern id="grain" width="70" height="70" patternUnits="userSpaceOnUse"><path d="M0 26 Q35 5 70 25 M0 40 Q35 62 70 44 M0 67 Q35 48 70 69" fill="none" stroke="#8c7358" stroke-opacity=".13" stroke-width="1"/></pattern>
+</defs>
+<rect width="1500" height="960" fill="url(#bg)"/><rect width="1500" height="960" fill="url(#spot)"/>
+<g opacity=".17" stroke="#737f70"><path d="M50 145H1450M50 822H1450"/></g>
+<ellipse cx="775" cy="755" rx="650" ry="100" fill="#191e19" opacity=".24" filter="url(#shadow)"/>
+<g>
+<path d="M185 418 L1310 418 L1440 648 L294 648 Z" fill="url(#ash)" stroke="#998260" stroke-width="3"/>
+<path d="M185 418 L1310 418 L1440 648 L294 648 Z" fill="url(#grain)" opacity=".55"/>
+<path d="M294 648 L1440 648 L1440 705 L294 705 Z" fill="url(#front)"/>
+<path d="M185 418L294 648 294 705 185 470Z" fill="#aa936f"/>
+<path d="M300 659H1432 M301 668H1436 M302 681H1438 M303 691H1438" stroke="#54462f" stroke-opacity=".24" stroke-width="3"/>
+<path d="M270 448 L1330 448" stroke="#fff1d2" stroke-opacity=".44" stroke-width="3"/>
+<g><path d="M258 476 L420 476 L447 601 L286 601 Z" fill="#1a231e" stroke="#8e9386" stroke-opacity=".35" stroke-width="5"/><path d="M267 486 L411 486 L435 588 L293 588 Z" fill="url(#metal)" stroke="#b9c0b4" stroke-opacity=".34" stroke-width="2"/><g transform="translate(270 491)"><path d="M34 22L67 47 62 81 104 104 M65 48L105 33 120 48" stroke="#a78658" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M34 22L67 47 62 81 104 104 M65 48L105 33 120 48" stroke="#d7bb8d" stroke-width=".8" fill="none"/></g></g><g><path d="M462 476 L624 476 L651 601 L490 601 Z" fill="#1a231e" stroke="#8e9386" stroke-opacity=".35" stroke-width="5"/><path d="M471 486 L615 486 L639 588 L497 588 Z" fill="url(#metal)" stroke="#b9c0b4" stroke-opacity=".34" stroke-width="2"/><g transform="translate(474 491)" stroke="#b6baae" fill="none" stroke-width="1.25" opacity=".8"><ellipse cx="84" cy="65" rx="20" ry="13.4"/><ellipse cx="84" cy="65" rx="34" ry="22.78"/><ellipse cx="84" cy="65" rx="48" ry="32.160000000000004"/><ellipse cx="84" cy="65" rx="62" ry="41.54"/><ellipse cx="84" cy="65" rx="76" ry="50.92"/></g></g><g><path d="M666 476 L828 476 L855 601 L694 601 Z" fill="#1a231e" stroke="#8e9386" stroke-opacity=".35" stroke-width="5"/><path d="M675 486 L819 486 L843 588 L701 588 Z" fill="url(#metal)" stroke="#b9c0b4" stroke-opacity=".34" stroke-width="2"/><g transform="translate(678 491)"><path d="M34 22L67 47 62 81 104 104 M65 48L105 33 120 48" stroke="#a78658" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M34 22L67 47 62 81 104 104 M65 48L105 33 120 48" stroke="#d7bb8d" stroke-width=".8" fill="none"/></g></g><g><path d="M870 476 L1032 476 L1059 601 L898 601 Z" fill="#1a231e" stroke="#8e9386" stroke-opacity=".35" stroke-width="5"/><path d="M879 486 L1023 486 L1047 588 L905 588 Z" fill="url(#metal)" stroke="#b9c0b4" stroke-opacity=".34" stroke-width="2"/><g transform="translate(882 491)"><path d="M28 22L143 22L144 94L30 94Z" fill="#29322d" stroke="#858f86" stroke-opacity=".45" stroke-width="2"/><path d="M38 31H132" stroke="#b0b7ad" stroke-opacity=".25"/></g></g><g><path d="M1074 476 L1236 476 L1263 601 L1102 601 Z" fill="#1a231e" stroke="#8e9386" stroke-opacity=".35" stroke-width="5"/><path d="M1083 486 L1227 486 L1251 588 L1109 588 Z" fill="url(#metal)" stroke="#b9c0b4" stroke-opacity=".34" stroke-width="2"/><g transform="translate(1086 491)" stroke="#b6baae" fill="none" stroke-width="1.25" opacity=".8"><ellipse cx="84" cy="65" rx="20" ry="13.4"/><ellipse cx="84" cy="65" rx="34" ry="22.78"/><ellipse cx="84" cy="65" rx="48" ry="32.160000000000004"/><ellipse cx="84" cy="65" rx="62" ry="41.54"/><ellipse cx="84" cy="65" rx="76" ry="50.92"/></g></g>
+<g transform="translate(0 0)"><ellipse cx="700" cy="476" rx="98" ry="20" fill="#151c18" opacity=".24" filter="url(#shadow)"/><path d="M654 456L741 448L781 497L630 503Z" fill="#252c27" stroke="#a4aca0" stroke-opacity=".5" stroke-width="3"/><path d="M654 430L631 246L761 235L782 438Z" fill="#171d1a" stroke="#d0ccb7" stroke-opacity=".5" stroke-width="4"/><path d="M664 419L646 258L748 249L766 425Z" fill="#313a32"/><path d="M682 285L713 323 702 367 744 405" stroke="url(#gold)" stroke-width="3" fill="none"/></g>
+<path d="M299 709 L1442 709" stroke="#7b6546" stroke-opacity=".35" stroke-width="4"/>
+</g>
+
+<text x="66" y="106" fill="#565f56" font-family="Arial,sans-serif" letter-spacing="4.3" font-size="17">KANSO WAY / STUDIO</text>
+<text x="1436" y="106" fill="#6d7569" font-family="Arial,sans-serif" text-anchor="end" letter-spacing="2.5" font-size="15">MODULAR COMPOSITION — CONCEPT STUDY</text>
+<text x="65" y="872" fill="#6d7569" font-family="Arial,sans-serif" letter-spacing="2.3" font-size="15">THE ARTIST — CURATED EDITION</text>
+</svg>

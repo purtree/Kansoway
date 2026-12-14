@@ -3,7 +3,7 @@ import {content} from './content.mjs';
 import {editions} from './editions.mjs';
 import {journal} from './journal.mjs';
 import {offerPage} from './offer-template.mjs';
-import {studioCopy} from './studio-copy.mjs';
+import {modularContent} from './modular-content.mjs';
 import {studioPage} from './studio-template.mjs';
 import {wordmark, iconFile, logoFile} from './logo.mjs';
 import {homeTeaser} from './teasers.mjs';
@@ -48,8 +48,8 @@ function footer(l,key){
 }
 function shell(l,key,body){
   const e=editions[l],a=typeof key==='number'?journal[l][key]:null,b=base(l);
-  const title=a?a.title+' | Kanso Way':key==='studio'?studioCopy[l].metaTitle:key==='drop'?e.drop.detailTitle+' | Kanso Way':'Kanso Way — Best of World Collection';
-  const description=a?.summary??(key==='studio'?studioCopy[l].intro:key==='drop'?e.drop.intro:e.intro);
+  const title=a?a.title+' | Kanso Way':key==='studio'?modularContent[l].metaTitle:key==='drop'?e.drop.detailTitle+' | Kanso Way':'Kanso Way — Best of World Collection';
+  const description=a?.summary??(key==='studio'?modularContent[l].metaDescription:key==='drop'?e.drop.intro:e.intro);
   const shareImage=key==='studio'?'kanso-link-workspace.webp':key==='drop'?'towel-set-study.webp':'hero-materials.webp';
   return `<!doctype html>
 <html lang="${l}" class="no-js"><head>
@@ -61,12 +61,12 @@ function shell(l,key,body){
 <link rel="icon" href="${b}assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="${b}assets/space-grotesk-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${b}assets/work-sans-regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${b}styles.css"><link rel="stylesheet" href="${b}teasers.css"><script src="${b}app.js" defer></script>
+<link rel="stylesheet" href="${b}styles.css"><link rel="stylesheet" href="${b}teasers.css">${key==='studio'?`<link rel="stylesheet" href="${b}modular-system.css">`:''}<script src="${b}app.js" defer></script>
 ${alternateUrls(key).map(([lang,url])=>`<link rel="alternate" hreflang="${lang}" href="${esc(url)}">`).join('\n')}
 </head><body>${header(l,key)}<main id="main" tabindex="-1">${body}</main>${footer(l,key)}</body></html>\n`;
 }
 function home(l){
-  const t=content[l],e=editions[l],s=studioCopy[l];
+  const t=content[l],e=editions[l],s=modularContent[l];
   return shell(l,null,`
 <section class="hero frame" aria-labelledby="hero-title">
 <div class="hero-top"><div><p class="eyebrow hero-label">${esc(e.heroLabel)}</p><h1 id="hero-title">${e.hero.map(x=>`<span>${esc(x)}</span>`).join('')}</h1></div><div class="hero-intro"><p>${esc(e.intro)}</p><div class="hero-actions"><a class="button" href="#collection">${esc(e.cta)}</a><a class="text-link" href="${link(l,l,'drop')}">${esc(e.secondaryCta)}</a></div></div></div>
@@ -95,19 +95,22 @@ ${e.regions.map((r,j)=>`<div class="range-panel region-panel" id="panel-${r.id}"
 <div class="gift-note"><h3>${esc(e.packages.giftTitle)}</h3><p>${esc(e.packages.giftText)}</p></div>
 </section>
 
-<section class="art-section" id="art" aria-labelledby="art-title"><div class="frame art-layout"><figure class="art-figure">${image(l,'art-teaser.webp',e.art.alt,'width="1536" height="1024" loading="lazy" decoding="async"')}<figcaption>${esc(e.art.caption)}</figcaption></figure><div class="art-copy"><p class="eyebrow">${esc(e.art.eyebrow)}</p><h2 id="art-title">${breaks(e.art.title)}</h2><p class="art-intro">${esc(e.art.text)}</p><p class="state-label">${esc(e.art.status)}</p><a class="text-link" href="${esc(mail(l,'Art Collection'))}">${esc(e.art.cta)}</a><p class="mail-note">${esc(e.preorder.mailNote)}</p></div></div></section>
+<section class="art-section" id="art" aria-labelledby="art-title"><div class="frame art-layout"><figure class="art-figure">${image(l,'art-teaser.webp',e.art.alt,'width="1536" height="1024" loading="lazy" decoding="async"')}<figcaption>${esc(e.art.caption)}</figcaption></figure><div class="art-copy"><p class="eyebrow">${esc(e.art.eyebrow)}</p><h2 id="art-title">${breaks(e.art.title)}</h2><p class="art-intro">${esc(e.art.text)}</p><p class="state-label">${esc(e.art.status)}</p><a class="text-link" href="${esc(mail(l,'Art Collection'))}">${esc(e.art.cta)}</a><a class="text-link" style="margin-top:7px" href="${link(l,l,'studio')}#art-editions">${esc(l==='cs'?'Art Collection na pracovním stole':l==='en'?'Art Collection for your desk':'Art Collection auf dem Schreibtisch')}</a><p class="mail-note">${esc(e.preorder.mailNote)}</p></div></div></section>
 
 <section class="studio studio-overview" id="studio" aria-labelledby="studio-title"><div class="frame">
-<div class="studio-heading"><div><p class="eyebrow">${esc(s.eyebrow)}</p><h2 id="studio-title">${esc(s.title)}</h2></div><div><h3>${esc(s.home.heading)}</h3><p>${esc(s.home.intro)}</p></div></div>
-<div class="studio-preview-grid"><a class="studio-preview-main" href="${link(l,l,'studio')}">${image(l,'kanso-link-workspace.webp',s.imageAlts.workspace,'width="1536" height="1024" loading="lazy" decoding="async"')}<span>${esc(s.home.previewTitle||s.scenes.items[0].title)}<span aria-hidden="true">↗</span></span></a><a class="studio-preview-detail" href="${link(l,l,'studio')}#module-stand">${image(l,'kanso-link-detail.webp',s.imageAlts.detail,'width="1536" height="1024" loading="lazy" decoding="async"')}<span>Stand<span aria-hidden="true">↗</span></span></a><a class="studio-preview-detail" href="${link(l,l,'studio')}#module-tray">${image(l,'kanso-link-change.webp',s.imageAlts.change,'width="1536" height="1024" loading="lazy" decoding="async"')}<span>Tray<span aria-hidden="true">↗</span></span></a></div>
-<ul class="studio-benefits">${s.home.benefits.map((x,i)=>`<li><span aria-hidden="true">0${i+1}</span>${esc(x)}</li>`).join('')}</ul>
-<div class="studio-bottom"><a class="text-link light" href="${link(l,l,'studio')}">${esc(s.home.cta)}</a><p>${esc(t.stage)}</p></div>
+<div class="studio-heading"><div><p class="eyebrow">KANSO WAY / STUDIO</p><h2 id="studio-title">Kanso-Link</h2></div><div><h3>${esc(s.heroTitle)}</h3><p>${esc(s.heroText)}</p></div></div>
+<div class="studio-preview-grid">
+<a class="studio-preview-main" href="${link(l,l,'studio')}#art-editions">${image(l,'kanso-system-gallery.svg',s.heroAlt,'width="1500" height="960" loading="lazy" decoding="async"')}<span>Art & Objects<span aria-hidden="true">↗</span></span></a>
+<a class="studio-preview-detail" href="${link(l,l,'studio')}#module-art">${image(l,'kanso-module-art.svg',s.modules.tabs[0].alt,'width="1200" height="850" loading="lazy" decoding="async"')}<span>Art Plate<span aria-hidden="true">↗</span></span></a>
+<a class="studio-preview-detail" href="${link(l,l,'studio')}#module-tray">${image(l,'kanso-module-tray.svg',s.modules.tabs[2].alt,'width="1200" height="850" loading="lazy" decoding="async"')}<span>Tray<span aria-hidden="true">↗</span></span></a></div>
+<ul class="studio-benefits">${s.introTriplet.map(([no,title])=>`<li><span aria-hidden="true">${no}</span>${esc(title)}</li>`).join('')}</ul>
+<div class="studio-bottom"><a class="text-link light" href="${link(l,l,'studio')}#art-editions">${esc(s.heroPrimary)}</a><p>${esc(t.stage)}</p></div>
 </div></section>
 ${homeTeaser({l,esc,image,studioHref:link(l,l,'studio')})}
 
 <section class="about frame" id="about" aria-labelledby="about-title"><div><p class="eyebrow">${esc(e.about.label)}</p><h2 id="about-title">${breaks(e.about.title)}</h2></div><div class="about-body"><p class="about-lead">${esc(e.about.intro)}</p><p class="about-detail">${esc(e.about.text)}</p><div class="principles">${e.about.principles.map(([h,p])=>`<div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('')}</div></div></section>
 
-<section class="journal frame" id="journal" aria-labelledby="journal-title"><div class="section-heading"><div><p class="eyebrow">${esc(t.journalLabel)}</p><h2 id="journal-title">${esc(t.journalHeading)}</h2></div></div><div class="journal-grid">${journal[l].map((a,j)=>`<article><a class="journal-image" href="${link(l,l,j)}" tabindex="-1" aria-hidden="true">${image(l,j===1?'hero-materials.webp':a.image,'','width="768" height="512" loading="lazy" decoding="async"')}</a><p class="eyebrow">${esc(a.kind)}</p><h3><a href="${link(l,l,j)}">${esc(a.title)}</a></h3><p class="journal-summary">${esc(a.summary)}</p><a class="text-link" href="${link(l,l,j)}" aria-label="${esc(t.read+': '+a.title)}">${esc(t.read)}</a></article>`).join('')}</div></section>
+<section class="journal frame" id="journal" aria-labelledby="journal-title"><div class="section-heading"><div><p class="eyebrow">${esc(t.journalLabel)}</p><h2 id="journal-title">${esc(t.journalHeading)}</h2></div></div><div class="journal-grid">${journal[l].map((a,j)=>`<article><a class="journal-image" href="${link(l,l,j)}" tabindex="-1" aria-hidden="true">${image(l,a.image,'','width="768" height="512" loading="lazy" decoding="async"')}</a><p class="eyebrow">${esc(a.kind)}</p><h3><a href="${link(l,l,j)}">${esc(a.title)}</a></h3><p class="journal-summary">${esc(a.summary)}</p><a class="text-link" href="${link(l,l,j)}" aria-label="${esc(t.read+': '+a.title)}">${esc(t.read)}</a></article>`).join('')}</div></section>
 
 <section class="interest-section" id="interest" aria-labelledby="interest-title"><div class="frame interest-layout"><div><p class="eyebrow">KANSO WAY BY STILLMA</p><h2 id="interest-title">${breaks(e.contact.title)}</h2><p>${esc(e.contact.text)}</p></div><div class="interest-controls"><label for="interest-topic">${esc(e.contact.topicsLabel)}</label><select id="interest-topic" data-interest-topic>${e.contact.topics.map(topic=>`<option value="${topic.value}" data-mail="${esc(mail(l,topic.label))}">${esc(topic.label)}</option>`).join('')}</select><a class="button" data-interest-link href="${esc(mail(l,e.contact.topics[0].label))}">${esc(e.contact.button)}</a><p class="mail-note">${esc(e.contact.note)}</p><a class="interest-email" href="mailto:petr@stillma.com">petr@stillma.com</a></div></div></section>
 
@@ -120,11 +123,12 @@ function article(l,i){
 <figure class="article-image">${image(l,a.image,a.alt,'width="1536" height="1024" decoding="async"')}<figcaption>${esc(i===0?t.studyCaption:t.studioCaption)}</figcaption></figure>
 <div class="article-body">${a.paragraphs.map(([h,p])=>`<section><h2>${esc(h)}</h2><p>${esc(p)}</p></section>`).join('')}</div><aside class="related"><p class="eyebrow">${esc(t.related)}</p>${journal[l].map((v,j)=>j===i?'':`<a href="${link(l,l,j)}">${esc(v.title)}</a>`).join('')}</aside></article>`);
 }
+for(const oldPath of ['bez-aplikace.html','en/without-an-app.html','de/ohne-app.html']) await rm('dist/'+oldPath,{force:true});
 for(const l of langs){
   await mkdir('dist/'+(l==='cs'?'':l),{recursive:true});
   await writeFile('dist/'+page(l),home(l));
   await writeFile('dist/'+page(l,'drop'),shell(l,'drop',offerPage({t:content[l],e:editions[l],l,b:base(l),esc,breaks,image,mail,homeHref:link(l,l)})));
-  await writeFile('dist/'+page(l,'studio'),shell(l,'studio',studioPage({c:studioCopy[l],l,esc,image,homeHref:link(l,l),journalHref:link(l,l,2)})));
+  await writeFile('dist/'+page(l,'studio'),shell(l,'studio',studioPage({l,esc,image,homeHref:link(l,l),journalHref:link(l,l,2)})));
   for(let i=0;i<journal[l].length;i++)await writeFile('dist/'+page(l,i),article(l,i));
 }
 await writeFile('dist/assets/icon.svg',iconFile);
