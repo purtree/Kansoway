@@ -1,3 +1,4 @@
+import {studioTeaser} from './teasers.mjs';
 /** Presentation of a proposed product, with six original visual studies. */
 export function studioPage({c,l,esc,image,homeHref,journalHref}) {
   const assets = {
@@ -43,6 +44,7 @@ export function studioPage({c,l,esc,image,homeHref,journalHref}) {
   <div class="link-material-list">${c.materials.items.map((m,i)=>`<div><span class="material-number" aria-hidden="true">0${i+1}</span><div><h3>${esc(m.title)}</h3><p>${esc(m.body)}</p></div></div>`).join('')}</div>
 </div><div class="link-exchange"><div><p class="eyebrow">${esc(c.exchange.eyebrow)}</p><p>${esc(c.exchange.body)}</p></div><ol>${c.exchange.steps.map((s,i)=>`<li><span aria-hidden="true">0${i+1}</span><p>${esc(s)}</p></li>`).join('')}</ol></div></section>
 
+${studioTeaser({l,esc,image})}
 <section class="link-feedback" id="studio-feedback" aria-labelledby="feedback-title"><div class="frame interest-layout"><div><p class="eyebrow">${esc(c.feedback.eyebrow)}</p><h2 id="feedback-title">${esc(c.feedback.title)}</h2><p>${esc(c.feedback.body)}</p></div><div class="interest-controls"><label for="studio-topic">${esc(c.feedback.label)}</label><select id="studio-topic" data-studio-topic>${c.feedback.options.map((o,i)=>`<option value="${esc(c.scenes.items[i]?.id||'other')}" data-mail-label="${esc(o.label)}" data-mail-body="${esc(o.body)}">${esc(o.label)}</option>`).join('')}</select><a class="button" data-studio-link href="${esc(draft(firstOption.label,firstOption.body))}">${esc(c.feedback.cta)}</a><p class="mail-note">${esc(c.feedback.note)}</p><a class="interest-email" href="mailto:petr@stillma.com">petr@stillma.com</a></div></div></section>
 
 <dialog class="lightbox link-lightbox" aria-label="${esc(c.gallery.title)}"><div class="lightbox-head"><span>Kanso-Link</span><button data-lightbox-close aria-label="${esc(c.gallery.close)}">${esc(c.gallery.close)}<span class="close-symbol" aria-hidden="true"></span></button></div>${image(l,assets.workspace[0],assets.workspace[1],'data-lightbox-image width="1536" height="1024" loading="lazy"')}<div class="lightbox-bottom"><p data-lightbox-caption>${esc(assets.workspace[2])}</p><div class="lightbox-controls"><button data-lightbox-prev aria-label="${esc(c.gallery.prev)}">←</button><span data-lightbox-count aria-live="polite" aria-atomic="true">1 / 6</span><button data-lightbox-next aria-label="${esc(c.gallery.next)}">→</button></div></div></dialog>

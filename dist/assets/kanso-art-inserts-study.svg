@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="960" viewBox="0 0 1500 960" role="img" aria-labelledby="title description">
+<title id="title">Kanso-Link — Art Editions material study</title>
+<desc id="description">Three sculptural aluminium module cover concepts on a charcoal background: engraved fracture, concentric relief and contoured waves. Concept illustration, not a finished product.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#323634"/><stop offset="1" stop-color="#171c1b"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#666966"/><stop offset=".18" stop-color="#3c423f"/><stop offset=".56" stop-color="#252a29"/><stop offset="1" stop-color="#0e1312"/></linearGradient>
+ <linearGradient id="metal2" x1="0" y1="0" x2=".95" y2="1"><stop stop-color="#727573"/><stop offset=".27" stop-color="#373c39"/><stop offset=".75" stop-color="#242b2a"/><stop offset="1" stop-color="#111716"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#d7d2c2" stop-opacity=".64"/><stop offset=".55" stop-color="#b7c0b9" stop-opacity=".1"/><stop offset="1" stop-color="#0b1010" stop-opacity=".4"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#cfad78"/><stop offset=".5" stop-color="#98734c"/><stop offset="1" stop-color="#e0b782"/></linearGradient>
+ <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 6 L7 6" stroke="#fff" stroke-opacity=".018" stroke-width=".8"/></pattern>
+ <filter id="shadow" x="-35%" y="-35%" width="180%" height="180%"><feGaussianBlur stdDeviation="30"/></filter>
+</defs>
+<rect width="1500" height="960" fill="url(#bg)"/><rect width="1500" height="960" fill="url(#grain)"/>
+<path d="M75 132H1425M75 830H1425" stroke="#9caaa0" stroke-opacity=".18"/>
+<text x="78" y="106" fill="#d7dacf" font-family="Arial,sans-serif" letter-spacing="5" font-size="17">KANSO WAY / STUDIO</text>
+<text x="1420" y="106" fill="#a9b5ab" font-family="Arial,sans-serif" text-anchor="end" letter-spacing="3.5" font-size="15">MATERIAL STUDY  /  001</text>
+<g opacity=".25" stroke="#bec2b7" stroke-width="1"><path d="M100 500H1400"/><path d="M120 690H1380"/></g>
+<g transform="translate(145 305) rotate(-12 205 205)">
+ <rect x="18" y="40" width="405" height="405" rx="33" fill="#000" opacity=".62" filter="url(#shadow)"/>
+ <rect x="0" y="0" width="405" height="405" rx="27" fill="#101513" stroke="#a8b0a7" stroke-opacity=".23" stroke-width="3"/>
+ <rect x="4" y="4" width="397" height="397" rx="25" fill="url(#metal)"/>
+ <rect x="18" y="18" width="369" height="369" rx="15" fill="none" stroke="#929b94" stroke-opacity=".28" stroke-width="1.8"/>
+ <path d="M70 95 L149 178 L131 233 L236 281 L271 334 M150 177 L220 132 L287 163 L339 133 M237 280 L313 252" fill="none" stroke="#191d1b" stroke-width="7" stroke-linecap="round"/>
+ <path d="M70 95 L149 178 L131 233 L236 281 L271 334 M150 177 L220 132 L287 163 L339 133 M237 280 L313 252" fill="none" stroke="url(#gold)" stroke-width="2.6" stroke-linecap="round"/>
+ <g fill="#cfbf9f" opacity=".48"><circle cx="149" cy="178" r="3"/><circle cx="236" cy="281" r="3"/></g>
+</g>
+<g transform="translate(545 207) rotate(7 215 215)">
+ <rect x="20" y="44" width="430" height="430" rx="36" fill="#000" opacity=".64" filter="url(#shadow)"/>
+ <rect width="430" height="430" rx="29" fill="#161c1a" stroke="#8c9792" stroke-opacity=".3" stroke-width="4"/>
+ <rect x="5" y="5" width="420" height="420" rx="26" fill="url(#metal2)"/>
+ <rect x="22" y="22" width="386" height="386" rx="17" fill="none" stroke="#c6cfc9" stroke-opacity=".2"/>
+ <g fill="none" stroke="#a4aca5" stroke-opacity=".58" stroke-width="2.1">
+ <ellipse cx="215" cy="215" rx="153" ry="153"/>
+ <ellipse cx="215" cy="215" rx="132" ry="132"/>
+ <ellipse cx="215" cy="215" rx="112" ry="112"/>
+ <ellipse cx="215" cy="215" rx="91" ry="91"/>
+ <ellipse cx="215" cy="215" rx="70" ry="70"/>
+ <ellipse cx="215" cy="215" rx="49" ry="49"/>
+ <ellipse cx="215" cy="215" rx="28" ry="28"/>
+ </g>
+ <path d="M84 215 Q215 65 346 215 Q215 365 84 215Z" fill="none" stroke="#dfdad0" stroke-opacity=".4" stroke-width="3"/>
+ <circle cx="215" cy="215" r="12" fill="#9cafa4" opacity=".55"/>
+</g>
+<g transform="translate(1020 318) rotate(14 195 195)">
+ <rect x="18" y="40" width="388" height="388" rx="32" fill="#000" opacity=".65" filter="url(#shadow)"/>
+ <rect width="390" height="390" rx="27" fill="#171c1b" stroke="#89958d" stroke-opacity=".4" stroke-width="3"/>
+ <rect x="4" y="4" width="382" height="382" rx="23" fill="url(#metal)"/>
+ <rect x="17" y="17" width="356" height="356" rx="17" fill="none" stroke="#b6c2b9" stroke-opacity=".25"/>
+ <g fill="none" stroke="#c5cec8" stroke-opacity=".55" stroke-width="2">
+  <path d="M38 118 C95 55 175 179 231 115 S310 47 350 95"/>
+  <path d="M38 140 C95 77 175 201 231 137 S310 69 350 117"/>
+  <path d="M38 162 C95 99 175 223 231 159 S310 91 350 139"/>
+  <path d="M38 184 C95 121 175 245 231 181 S310 113 350 161"/>
+  <path d="M38 206 C95 143 175 267 231 203 S310 135 350 183"/>
+  <path d="M38 228 C95 165 175 289 231 225 S310 157 350 205"/>
+  <path d="M38 250 C95 187 175 311 231 247 S310 179 350 227"/>
+  <path d="M38 272 C95 209 175 333 231 269 S310 201 350 249"/>
+  <path d="M38 294 C95 231 175 355 231 291 S310 223 350 271"/>
+ </g>
+</g>
+<text x="80" y="886" fill="#b9c2b9" font-family="Arial,sans-serif" letter-spacing="3" font-size="18">ENGRAVED / RELIEF / EXPLORATION</text>
+<text x="1420" y="886" fill="#adb6ad" font-family="Arial,sans-serif" text-anchor="end" letter-spacing="2.5" font-size="15">CONCEPT — NOT A PRODUCT PHOTO</text>
+</svg>

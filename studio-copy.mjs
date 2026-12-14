@@ -5,7 +5,7 @@ export const studioCopy = {
     "back": "Zpět na Kanso Way",
     "eyebrow": "KANSO WAY / STUDIO",
     "lead": "Polička pod monitor s výměnnými moduly",
-    "intro": "Navrhujeme ji tak, aby se pod ni vešla klávesnice a drobnosti nahoře měly svoje místo. K tomu slouží tři moduly: tácek, stojánek na telefon a modul pro nabíjení.",
+    "intro": "Navrhujeme poličku, pod kterou schováte klávesnici a na které budou mít drobnosti své místo. Ve studiích ukazujeme tácek, stojánek na telefon i možnost nabíjení. Elektroniku chceme řešit až po ověření konstrukce.",
     "moduleCta": "Prohlédnout moduly",
     "useCta": "Jak může vypadat váš stůl",
     "conceptNote": "Zatím jde o návrh. Na prototypu teprve vyzkoušíme, jak budou díly držet pohromadě a fungovat.",
@@ -69,7 +69,7 @@ export const studioCopy = {
     "modules": {
       "eyebrow": "Tři výměnné moduly",
       "title": "Tácek, stojánek a nabíjení",
-      "intro": "Všechny tři moduly mají mít stejně velkou čtvercovou základnu. Díky tomu je půjde v přední části poličky přesouvat a měnit.",
+      "intro": "V návrhu mají moduly stejný čtvercový půdorys, aby je bylo možné přeskupovat. Rozměry a způsob uchycení ještě musíme ověřit.",
       "items": [
         {
           "id": "tray",
@@ -171,7 +171,7 @@ export const studioCopy = {
     "back": "Back to Kanso Way",
     "eyebrow": "KANSO WAY / STUDIO",
     "lead": "A workspace system with interchangeable modules.",
-    "intro": "A wooden base and three proposed interchangeable modules. A place for your phone, small items and keyboard, arranged around the way you work.",
+    "intro": "A wooden shelf with room for a keyboard, plus interchangeable parts for the things you keep nearby. The tray and phone stand are mechanical concepts; charging is a later engineering possibility.",
     "moduleCta": "Explore the modules",
     "useCta": "Examples in use",
     "conceptNote": "Design visualisations. Construction, attachments and functions require prototype verification.",
@@ -337,7 +337,7 @@ export const studioCopy = {
     "back": "Zurück zu Kanso Way",
     "eyebrow": "KANSO WAY / STUDIO",
     "lead": "Ein Arbeitsplatzsystem mit austauschbaren Modulen.",
-    "intro": "Eine Holzbasis und drei Entwürfe austauschbarer Module. Platz für Telefon, Kleinigkeiten und Tastatur, passend zu Ihrer Arbeitsweise.",
+    "intro": "Eine Holzablage mit Platz für die Tastatur und austauschbaren Teilen für Dinge, die griffbereit bleiben sollen. Schale und Telefonständer sind mechanische Entwürfe; Ladefunktionen bleiben eine spätere Entwicklung.",
     "moduleCta": "Module entdecken",
     "useCta": "Anwendungsbeispiele",
     "conceptNote": "Visualisierungen des Entwurfs. Konstruktion, Befestigung und Funktionen müssen am Prototyp geprüft werden.",

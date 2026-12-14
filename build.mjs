@@ -6,6 +6,7 @@ import {offerPage} from './offer-template.mjs';
 import {studioCopy} from './studio-copy.mjs';
 import {studioPage} from './studio-template.mjs';
 import {wordmark, iconFile, logoFile} from './logo.mjs';
+import {homeTeaser} from './teasers.mjs';
 
 const langs=['cs','en','de'];
 const publicSite=process.env.PUBLIC_SITE==='1';
@@ -60,7 +61,7 @@ function shell(l,key,body){
 <link rel="icon" href="${b}assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="${b}assets/space-grotesk-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${b}assets/work-sans-regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${b}styles.css"><script src="${b}app.js" defer></script>
+<link rel="stylesheet" href="${b}styles.css"><link rel="stylesheet" href="${b}teasers.css"><script src="${b}app.js" defer></script>
 ${alternateUrls(key).map(([lang,url])=>`<link rel="alternate" hreflang="${lang}" href="${esc(url)}">`).join('\n')}
 </head><body>${header(l,key)}<main id="main" tabindex="-1">${body}</main>${footer(l,key)}</body></html>\n`;
 }
@@ -102,6 +103,7 @@ ${e.regions.map((r,j)=>`<div class="range-panel region-panel" id="panel-${r.id}"
 <ul class="studio-benefits">${s.home.benefits.map((x,i)=>`<li><span aria-hidden="true">0${i+1}</span>${esc(x)}</li>`).join('')}</ul>
 <div class="studio-bottom"><a class="text-link light" href="${link(l,l,'studio')}">${esc(s.home.cta)}</a><p>${esc(t.stage)}</p></div>
 </div></section>
+${homeTeaser({l,esc,image,studioHref:link(l,l,'studio')})}
 
 <section class="about frame" id="about" aria-labelledby="about-title"><div><p class="eyebrow">${esc(e.about.label)}</p><h2 id="about-title">${breaks(e.about.title)}</h2></div><div class="about-body"><p class="about-lead">${esc(e.about.intro)}</p><p class="about-detail">${esc(e.about.text)}</p><div class="principles">${e.about.principles.map(([h,p])=>`<div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('')}</div></div></section>
 
